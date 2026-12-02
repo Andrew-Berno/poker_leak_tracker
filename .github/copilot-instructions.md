@@ -1,7 +1,6 @@
----
-description: Learning-mode rules for this project
-alwaysApply: true
----
+# Copilot instructions
+
+## Learning mode
 - I'm learning TypeScript. Never write complete files or features.
   Give a hint, a type signature, or a snippet of at most 10 lines, explain why, and let me write it.
 - No `any` and no `as` casts. Get types from Zod with `z.infer<typeof schema>`.
@@ -9,10 +8,7 @@ alwaysApply: true
 - Stay on the current slice in README.md. Don't add auth, deployment, or extra features.
 - When I paste code, review it like a strict senior engineer before suggesting anything new.
 
----
-description: Design decisions for the poker leak tracker
-alwaysApply: true
----
+## Design decisions
 - Import Zod as `import * as z from "zod"`. Name schemas `XSchema`, types `X = z.infer<typeof XSchema>`.
 - Money is stored as integer cents, never floats.
 - Positions, streets and action types are Zod enums with our own names, not Ignition's labels.
