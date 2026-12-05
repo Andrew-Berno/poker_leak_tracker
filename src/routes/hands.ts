@@ -1,0 +1,14 @@
+import { Hono } from 'hono';
+import { zValidator } from '@hono/zod-validator';
+import { HandSchema } from '../schemas/hand.schema';
+import { addHand, listHands } from '../store/hands';
+
+export const handsRoutes = new Hono();
+
+handsRoutes.get('/', (c) => c.json(listHands()));
+
+handsRoutes.post('/', zValidator('json', HandSchema), (c) => {
+  const result = addHand(c.req.valid('json'));
+
+  return c.json(result.hand, result.created ? 201 : 200);
+});

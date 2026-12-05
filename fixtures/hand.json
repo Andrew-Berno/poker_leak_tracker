@@ -1,0 +1,22 @@
+{
+  "handId": "4512345678",
+  "bigBlindCents": 10,
+  "heroPosition": "button",
+  "heroCards": ["As", "Kd"],
+  "board": ["Qh", "Jc", "2s"],
+  "actions": [
+    {
+      "street": "preflop",
+      "position": "cutoff",
+      "type": "raise",
+      "amountCents": 25
+    },
+    {
+      "street": "preflop",
+      "position": "button",
+      "type": "call",
+      "amountCents": 25
+    },
+    { "street": "flop", "position": "cutoff", "type": "check" }
+  ]
+}
