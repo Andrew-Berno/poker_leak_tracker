@@ -6,14 +6,16 @@ and gives AI coaching on specific hands.
 **Stack:** Bun · Hono · Zod · PostgreSQL + Drizzle · Vercel AI SDK
 
 ## Getting started
+
 ```sh
 bun install
 bun run dev   # http://localhost:3000
 ```
 
 ## Roadmap
+
 - [x] Setup: Bun + Hono scaffold, Cursor rules, GitHub
-- [ ] Slice 1: Zod hand schema + in-memory POST/GET /hands + bun tests  ← current
+- [x] Slice 1: Zod hand schema + in-memory POST/GET /hands + bun tests ← current
 - [ ] Slice 2: Docker Postgres + Drizzle schema, replace in-memory store
 - [ ] Slice 3: Ignition text parser, async ingestion jobs, dedup on hand ID
 - [ ] Slice 4: SQL leak stats (VPIP, PFR, positional bb/100) + indexes
