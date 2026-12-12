@@ -1,20 +1,25 @@
 import type { Hand } from '../schemas/hand.schema';
+import { db } from '../db/client';
+import { hands } from '../db/schema';
 
 type AddHandResult = { hand: Hand; created: boolean };
 
-const hands: Hand[] = [];
+const memoryHands: Hand[] = [];
 
-export const addHand = (hand: Hand): AddHandResult => {
-  const existingHand = hands.find(
-    (storedHand) => storedHand.handId === hand.handId,
-  );
+export const addHand = async (hand: Hand): Promise<AddHandResult> => {
+  const inserted = await db
+    .insert(hands)
+    .values({
+      handId: hand.handId,
+      bigBlindCents: hand.bigBlindCents,
+      heroPosition: hand.heroPosition,
+      heroCards: hand.heroCards,
+      board: hand.board,
+    })
+    .onConflictDoNothing()
+    .returning({ handId: hands.handId });
 
-  if (existingHand) {
-    return { hand: existingHand, created: false };
-  }
-
-  hands.push(hand);
-  return { hand, created: true };
+  return { hand, created: inserted.length === 1 };
 };
 
-export const listHands = (): Hand[] => [...hands];
+export const listHands = (): Hand[] => [...memoryHands];

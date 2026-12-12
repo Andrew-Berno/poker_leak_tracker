@@ -7,8 +7,8 @@ export const handsRoutes = new Hono();
 
 handsRoutes.get('/', (c) => c.json(listHands()));
 
-handsRoutes.post('/', zValidator('json', HandSchema), (c) => {
-  const result = addHand(c.req.valid('json'));
+handsRoutes.post('/', zValidator('json', HandSchema), async (c) => {
+  const result = await addHand(c.req.valid('json'));
 
   return c.json(result.hand, result.created ? 201 : 200);
 });
