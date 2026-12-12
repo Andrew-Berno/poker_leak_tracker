@@ -1,6 +1,12 @@
-import { it, expect } from 'bun:test';
+import { it, expect, beforeAll } from 'bun:test';
+import { db } from '../src/db/client';
+import { hands } from '../src/db/schema';
 import app from '../src/index';
 import hand from '../fixtures/hand.json';
+
+beforeAll(async () => {
+  await db.delete(hands);
+});
 
 const postHand = (body: unknown) =>
   app.request('/hands', {

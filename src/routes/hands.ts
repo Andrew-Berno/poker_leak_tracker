@@ -5,7 +5,7 @@ import { addHand, listHands } from '../store/hands';
 
 export const handsRoutes = new Hono();
 
-handsRoutes.get('/', (c) => c.json(listHands()));
+handsRoutes.get('/', async (c) => c.json(await listHands()));
 
 handsRoutes.post('/', zValidator('json', HandSchema), async (c) => {
   const result = await addHand(c.req.valid('json'));

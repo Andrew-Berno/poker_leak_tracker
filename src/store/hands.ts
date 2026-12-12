@@ -1,10 +1,14 @@
-import type { Hand } from '../schemas/hand.schema';
+import { asc } from 'drizzle-orm';
+import {
+  ActionSchema,
+  HandSchema,
+  type Action,
+  type Hand,
+} from '../schemas/hand.schema';
 import { db } from '../db/client';
 import { handActions, hands } from '../db/schema';
 
 type AddHandResult = { hand: Hand; created: boolean };
-
-const memoryHands: Hand[] = [];
 
 export const addHand = async (hand: Hand): Promise<AddHandResult> => {
   return db.transaction(async (tx) => {
@@ -41,4 +45,40 @@ export const addHand = async (hand: Hand): Promise<AddHandResult> => {
   });
 };
 
-export const listHands = (): Hand[] => [...memoryHands];
+export const listHands = async (): Promise<Hand[]> => {
+  const [handRows, actionRows] = await Promise.all([
+    db.select().from(hands),
+    db
+      .select()
+      .from(handActions)
+      .orderBy(asc(handActions.handId), asc(handActions.sequence)),
+  ]);
+
+  const actionsByHand = new Map<string, Action[]>();
+  for (const row of actionRows) {
+    const action = ActionSchema.parse({
+      street: row.street,
+      position: row.position,
+      type: row.type,
+      ...(row.amountCents !== null ? { amountCents: row.amountCents } : {}),
+    });
+
+    const list = actionsByHand.get(row.handId);
+    if (list) {
+      list.push(action);
+    } else {
+      actionsByHand.set(row.handId, [action]);
+    }
+  }
+
+  return handRows.map((row) =>
+    HandSchema.parse({
+      handId: row.handId,
+      bigBlindCents: row.bigBlindCents,
+      heroPosition: row.heroPosition,
+      heroCards: row.heroCards,
+      board: row.board,
+      actions: actionsByHand.get(row.handId) ?? [],
+    }),
+  );
+};

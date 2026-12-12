@@ -15,9 +15,9 @@ bun run dev   # http://localhost:3000
 ## Roadmap
 
 - [x] Setup: Bun + Hono scaffold, Cursor rules, GitHub
-- [x] Slice 1: Zod hand schema + in-memory POST/GET /hands + bun tests ← current
-- [ ] Slice 2: Docker Postgres + Drizzle schema, replace in-memory store
-- [ ] Slice 3: Ignition text parser, async ingestion jobs, dedup on hand ID
+- [x] Slice 1: Zod hand schema + in-memory POST/GET /hands + bun tests
+- [x] Slice 2: Docker Postgres + Drizzle schema, replace in-memory store
+- [ ] Slice 3: Ignition text parser, async ingestion jobs, dedup on hand ID ← current
 - [ ] Slice 4: SQL leak stats (VPIP, PFR, positional bb/100) + indexes
 - [ ] Slice 5: AI coach: POST /hands/:id/analyze with a Zod coaching schema
 - [ ] Slice 6: Vector search (pgvector) for similar spots
