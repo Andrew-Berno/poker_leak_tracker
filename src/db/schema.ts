@@ -6,16 +6,13 @@ import {
   serial,
   unique,
   timestamp,
+  boolean,
 } from 'drizzle-orm/pg-core';
-import {
-  PositionSchema,
-  StreetSchema,
-  ActionTypeSchema,
-} from '../schemas/hand.schema';
+import { ACTION_TYPES, POSITIONS, STREETS } from '../schemas/hand.schema';
 
-export const positionEnum = pgEnum('position', PositionSchema.options);
-export const streetEnum = pgEnum('street', StreetSchema.options);
-export const actionTypeEnum = pgEnum('action_type', ActionTypeSchema.options);
+export const positionEnum = pgEnum('position', POSITIONS);
+export const streetEnum = pgEnum('street', STREETS);
+export const actionTypeEnum = pgEnum('action_type', ACTION_TYPES);
 
 export const hands = pgTable('hands', {
   handId: text('hand_id').primaryKey(),
@@ -38,6 +35,7 @@ export const handActions = pgTable(
     position: positionEnum('position').notNull(),
     type: actionTypeEnum('type').notNull(),
     amountCents: integer('amount_cents'),
+    isAllIn: boolean('is_all_in').notNull().default(false),
   },
   (table) => [unique('hand_sequence_unique').on(table.handId, table.sequence)],
 );

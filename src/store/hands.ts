@@ -37,6 +37,7 @@ export const addHand = async (hand: Hand): Promise<AddHandResult> => {
           position: action.position,
           type: action.type,
           amountCents: 'amountCents' in action ? action.amountCents : null,
+          isAllIn: 'isAllIn' in action ? action.isAllIn : false,
         })),
       );
     }
@@ -60,7 +61,9 @@ export const listHands = async (): Promise<Hand[]> => {
       street: row.street,
       position: row.position,
       type: row.type,
-      ...(row.amountCents !== null ? { amountCents: row.amountCents } : {}),
+      ...(row.amountCents !== null
+        ? { amountCents: row.amountCents, isAllIn: row.isAllIn }
+        : {}),
     });
 
     const list = actionsByHand.get(row.handId);

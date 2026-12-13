@@ -1,0 +1,2430 @@
+Ignition Hand #4931553318 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:26:12
+Seat 1: UTG+1 ($10.55 in chips)
+Seat 4: Small Blind ($10.18 in chips)
+Seat 5: Big Blind [ME] ($10 in chips)
+Seat 6: UTG ($33.65 in chips)
+Set dealer [%SeatNo%]
+Small Blind : Small Blind $0.05
+Big Blind [ME] : Big blind $0.10
+*** HOLE CARDS ***
+UTG+1 : Card dealt to a spot [7s Js]
+Small Blind : Card dealt to a spot [4d Jh]
+Big Blind [ME] : Card dealt to a spot [5h 2h]
+UTG : Card dealt to a spot [Kc 2s]
+Seat stand
+Table leave user
+UTG : Folds
+UTG+1 : Folds
+Small Blind : Folds
+Big Blind [ME] : Does not show [5h 2h] (High Card)
+Big Blind [ME] : Hand result $0.15
+*** SUMMARY ***
+Total Pot($0.15)
+Seat+1: UTG+1 Folded before the FLOP
+Seat+4: Small Blind Folded before the FLOP
+Seat+5: Big Blind $0.15 [Does not show]
+Seat+6: UTG Folded before the FLOP
+
+
+Ignition Hand #4931553345 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:26:23
+Seat 1: UTG ($10.55 in chips)
+Seat 4: Dealer ($10.13 in chips)
+Seat 5: Small Blind [ME] ($10.05 in chips)
+Seat 6: Big Blind ($33.65 in chips)
+Dealer : Set dealer [4]
+Small Blind [ME] : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+UTG : Card dealt to a spot [Qd 9d]
+Dealer : Card dealt to a spot [3c Kh]
+Small Blind [ME] : Card dealt to a spot [Ks Qc]
+Big Blind : Card dealt to a spot [4s 4d]
+UTG : Raises $0.22 to $0.22
+Dealer : Folds
+Small Blind [ME] : Folds
+Seat stand
+Table leave user
+Big Blind : Folds (timeout)
+Big Blind : Seat sit out
+UTG : Return uncalled portion of bet $0.12
+Big Blind : Seat re-join
+UTG : Does not show [Qd 9d] (High Card)
+UTG : Hand result $0.25
+*** SUMMARY ***
+Total Pot($0.25)
+Seat+1: UTG $0.25 [Does not show]
+Seat+4: Dealer Folded before the FLOP
+Seat+5: Small Blind Folded before the FLOP
+Seat+6: Big Blind Folded before the FLOP
+
+
+Ignition Hand #4931553466 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:27:00
+Seat 1: Big Blind ($10.70 in chips)
+Seat 4: UTG ($10.13 in chips)
+Seat 5: Dealer [ME] ($10 in chips)
+Seat 6: Small Blind ($33.55 in chips)
+Dealer [ME] : Set dealer [5]
+Small Blind : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+Big Blind : Card dealt to a spot [9d 9c]
+UTG : Card dealt to a spot [Th Kd]
+Dealer [ME] : Card dealt to a spot [5s Jh]
+Small Blind : Card dealt to a spot [Kh 4s]
+UTG : Raises $0.25 to $0.25
+Dealer [ME] : Folds
+Table enter user
+Table leave user
+Small Blind : Folds
+Big Blind : Raises $1 to $1.10
+UTG : Folds
+Big Blind : Return uncalled portion of bet $0.85
+Big Blind : Does not show [9d 9c] (High Card)
+Big Blind : Hand result $0.55
+UTG : Table deposit $0.12
+*** SUMMARY ***
+Total Pot($0.55)
+Seat+1: Big Blind $0.55 [Does not show]
+Seat+4: UTG Folded before the FLOP
+Seat+5: Dealer Folded before the FLOP
+Seat+6: Small Blind Folded before the FLOP
+
+
+Ignition Hand #4931553524 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:27:23
+Seat 1: Small Blind ($11 in chips)
+Seat 4: Big Blind ($10 in chips)
+Seat 5: UTG [ME] ($10 in chips)
+Seat 6: Dealer ($33.50 in chips)
+Dealer : Set dealer [6]
+Small Blind : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+Small Blind : Card dealt to a spot [6c Jc]
+Big Blind : Card dealt to a spot [8h 9c]
+UTG [ME] : Card dealt to a spot [6h Qs]
+Dealer : Card dealt to a spot [Th 3c]
+UTG [ME] : Folds
+Dealer : Folds
+Small Blind : Folds
+Big Blind : Does not show [8h 9c] (High Card)
+Big Blind : Hand result $0.15
+*** SUMMARY ***
+Total Pot($0.15)
+Seat+1: Small Blind Folded before the FLOP
+Seat+4: Big Blind $0.15 [Does not show]
+Seat+5: UTG Folded before the FLOP
+Seat+6: Dealer Folded before the FLOP
+
+
+Ignition Hand #4931553564 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:27:36
+Seat 1: Dealer ($10.95 in chips)
+Seat 4: Small Blind ($10.05 in chips)
+Seat 5: Big Blind [ME] ($10 in chips)
+Seat 6: UTG ($33.50 in chips)
+Dealer : Set dealer [1]
+Small Blind : Small Blind $0.05
+Big Blind [ME] : Big blind $0.10
+*** HOLE CARDS ***
+Dealer : Card dealt to a spot [6c Ad]
+Small Blind : Card dealt to a spot [Kd Qc]
+Big Blind [ME] : Card dealt to a spot [9s 5h]
+UTG : Card dealt to a spot [7h 7s]
+UTG : Raises $0.22 to $0.22
+Dealer : Folds
+Small Blind : Raises $1.01 to $1.06
+Big Blind [ME] : Folds
+UTG : Calls $0.84
+*** FLOP *** [Kh 3c Qs]
+Small Blind : Bets $0.53
+UTG : Folds
+Small Blind : Return uncalled portion of bet $0.53
+Small Blind : Does not show [Kd Qc] (Two pair)
+Small Blind : Hand result $2.11
+*** SUMMARY ***
+Total Pot($2.22)
+Board [Kh 3c Qs  ]
+Seat+1: Dealer Folded before the FLOP
+Seat+4: Small Blind $2.11 [Does not show]
+Seat+5: Big Blind Folded before the FLOP
+Seat+6: UTG Folded on the FLOP
+
+
+Ignition Hand #4931553675 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:28:16
+Seat 1: UTG ($10.95 in chips)
+Seat 4: Dealer ($11.10 in chips)
+Seat 5: Small Blind [ME] ($9.90 in chips)
+Seat 6: Big Blind ($32.44 in chips)
+Dealer : Set dealer [4]
+Small Blind [ME] : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+UTG : Card dealt to a spot [7d 7s]
+Dealer : Card dealt to a spot [5s 2c]
+Small Blind [ME] : Card dealt to a spot [6h 9d]
+Big Blind : Card dealt to a spot [6s Kh]
+Table enter user
+Seat sit down
+Table deposit $10
+UTG : Raises $0.22 to $0.22
+Dealer : Folds
+Small Blind [ME] : Folds
+Big Blind : Folds
+UTG : Return uncalled portion of bet $0.12
+UTG : Does not show [7d 7s] (High Card)
+UTG : Hand result $0.25
+*** SUMMARY ***
+Total Pot($0.25)
+Seat+1: UTG $0.25 [Does not show]
+Seat+4: Dealer Folded before the FLOP
+Seat+5: Small Blind Folded before the FLOP
+Seat+6: Big Blind Folded before the FLOP
+
+
+Ignition Hand #4931553761 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:28:44
+Seat 1: Big Blind ($11.10 in chips)
+Seat 4: UTG ($11.10 in chips)
+Seat 5: Dealer [ME] ($9.85 in chips)
+Seat 6: Small Blind ($32.34 in chips)
+Dealer [ME] : Set dealer [5]
+Small Blind : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+Big Blind : Card dealt to a spot [5c 7c]
+UTG : Card dealt to a spot [Tc Ks]
+Dealer [ME] : Card dealt to a spot [Ts Qs]
+Small Blind : Card dealt to a spot [Td 8d]
+UTG : Raises $0.25 to $0.25
+Dealer [ME] : Calls $0.25
+Small Blind : Folds
+Big Blind : Calls $0.15
+*** FLOP *** [Qh 6c 2c]
+Big Blind : Checks
+UTG : Checks
+Dealer [ME] : Bets $0.50
+Big Blind : Calls $0.50
+UTG : Folds
+*** TURN *** [Qh 6c 2c] [Kd]
+Big Blind : Checks
+Dealer [ME] : Checks
+*** RIVER *** [Qh 6c 2c Kd] [Th]
+Big Blind : Checks
+Dealer [ME] : Bets $1
+Big Blind : Folds
+Dealer [ME] : Return uncalled portion of bet $1
+Dealer [ME] : Does not show [Ts Qs] (Two pair)
+Dealer [ME] : Hand result $1.71
+*** SUMMARY ***
+Total Pot($1.80)
+Board [Qh 6c 2c Kd Th]
+Seat+1: Big Blind Folded on the RIVER
+Seat+4: UTG Folded on the FLOP
+Seat+5: Dealer $1.71 [Does not show]
+Seat+6: Small Blind Folded before the FLOP
+
+
+Ignition Hand #4931554033 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:30:24
+Seat 1: Small Blind ($10.35 in chips)
+Seat 2: Big Blind ($10 in chips)
+Seat 4: UTG ($10.85 in chips)
+Seat 5: UTG+1 [ME] ($10.81 in chips)
+Seat 6: Dealer ($32.29 in chips)
+Dealer : Set dealer [6]
+Small Blind : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+Small Blind : Card dealt to a spot [5c Qd]
+Big Blind : Card dealt to a spot [Jd 5d]
+UTG : Card dealt to a spot [6c 6h]
+UTG+1 [ME] : Card dealt to a spot [Ad Ah]
+Dealer : Card dealt to a spot [5h 4c]
+UTG : Raises $0.25 to $0.25
+UTG+1 [ME] : Raises $0.65 to $0.65
+Dealer : Folds
+Small Blind : Folds
+Big Blind : Folds
+UTG : Folds
+UTG+1 [ME] : Return uncalled portion of bet $0.40
+UTG+1 [ME] : Does not show [Ad Ah] (High Card)
+UTG+1 [ME] : Hand result $0.65
+UTG : Seat sit out
+*** SUMMARY ***
+Total Pot($0.65)
+Seat+1: Small Blind Folded before the FLOP
+Seat+2: Big Blind Folded before the FLOP
+Seat+4: UTG Folded before the FLOP
+Seat+5: UTG+1 $0.65 [Does not show]
+Seat+6: Dealer Folded before the FLOP
+
+
+Ignition Hand #4931554104 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:30:50
+Seat 1: Dealer ($10.30 in chips)
+Seat 2: Small Blind ($9.90 in chips)
+Seat 5: Big Blind [ME] ($11.21 in chips)
+Seat 6: UTG ($32.29 in chips)
+Dealer : Set dealer [1]
+Small Blind : Small Blind $0.05
+Big Blind [ME] : Big blind $0.10
+*** HOLE CARDS ***
+Dealer : Card dealt to a spot [Kd Kc]
+Small Blind : Card dealt to a spot [6d Jd]
+Big Blind [ME] : Card dealt to a spot [Ac Qd]
+UTG : Card dealt to a spot [Tc 4h]
+Seat re-join
+Seat stand
+Table leave user
+UTG : Folds
+Dealer : Raises $0.25 to $0.25
+Small Blind : Folds
+Table enter user
+Seat sit down
+Table deposit $10
+Seat stand
+Table leave user
+Big Blind [ME] : Raises $1 to $1.10
+Dealer : Raises $2.28 to $2.53
+Big Blind [ME] : Folds
+Dealer : Return uncalled portion of bet $1.43
+Table enter user
+Seat sit down
+Table deposit $10
+Dealer : Does not show [Kd Kc] (High Card)
+Dealer : Hand result $2.25
+*** SUMMARY ***
+Total Pot($2.25)
+Seat+1: Dealer $2.25 [Does not show]
+Seat+2: Small Blind Folded before the FLOP
+Seat+5: Big Blind Folded before the FLOP
+Seat+6: UTG Folded before the FLOP
+
+
+Ignition Hand #4931554287 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:31:53
+Seat 1: UTG ($11.45 in chips)
+Seat 2: Dealer ($9.85 in chips)
+Seat 5: Small Blind [ME] ($10.11 in chips)
+Seat 6: Big Blind ($32.29 in chips)
+Dealer : Set dealer [2]
+Small Blind [ME] : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+UTG : Card dealt to a spot [As Jh]
+Dealer : Card dealt to a spot [Jd 9s]
+Small Blind [ME] : Card dealt to a spot [5d Kh]
+Big Blind : Card dealt to a spot [Jc 3h]
+Seat stand
+Table leave user
+UTG : Raises $0.25 to $0.25
+Dealer : Folds
+Small Blind [ME] : Folds
+Big Blind : Folds
+UTG : Return uncalled portion of bet $0.15
+UTG : Does not show [As Jh] (High Card)
+UTG : Hand result $0.25
+*** SUMMARY ***
+Total Pot($0.25)
+Seat+1: UTG $0.25 [Does not show]
+Seat+2: Dealer Folded before the FLOP
+Seat+5: Small Blind Folded before the FLOP
+Seat+6: Big Blind Folded before the FLOP
+
+
+Ignition Hand #4931554331 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:32:07
+Seat 1: Big Blind ($11.60 in chips)
+Seat 2: UTG ($9.85 in chips)
+Seat 5: Dealer [ME] ($10.06 in chips)
+Seat 6: Small Blind ($32.19 in chips)
+Dealer [ME] : Set dealer [5]
+Small Blind : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+Big Blind : Card dealt to a spot [Kh 6s]
+UTG : Card dealt to a spot [Ah 8h]
+Dealer [ME] : Card dealt to a spot [5c 2d]
+Small Blind : Card dealt to a spot [Jd 7h]
+Table enter user
+Seat sit down
+Table deposit $10
+UTG : Raises $0.35 to $0.35
+Seat stand
+Table leave user
+Dealer [ME] : Folds
+Small Blind : Folds
+Big Blind : Folds
+UTG : Return uncalled portion of bet $0.25
+UTG : Does not show [Ah 8h] (High Card)
+UTG : Hand result $0.25
+*** SUMMARY ***
+Total Pot($0.25)
+Seat+1: Big Blind Folded before the FLOP
+Seat+2: UTG $0.25 [Does not show]
+Seat+5: Dealer Folded before the FLOP
+Seat+6: Small Blind Folded before the FLOP
+
+
+Ignition Hand #4931554386 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:32:25
+Seat 1: Small Blind ($11.50 in chips)
+Seat 2: Big Blind ($10 in chips)
+Seat 5: UTG [ME] ($10.06 in chips)
+Seat 6: Dealer ($32.14 in chips)
+Dealer : Set dealer [6]
+Small Blind : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+Small Blind : Card dealt to a spot [4c Ac]
+Big Blind : Card dealt to a spot [8c 5c]
+UTG [ME] : Card dealt to a spot [2s Ad]
+Dealer : Card dealt to a spot [2h 6s]
+UTG [ME] : Folds
+Dealer : Folds
+Small Blind : Raises $0.25 to $0.30
+Big Blind : Calls $0.20
+*** FLOP *** [8d Qs 8h]
+Small Blind : Checks
+Table enter user
+Seat sit down
+Table deposit $10
+Big Blind : Bets $0.38
+Table enter user
+Seat sit down
+Table deposit $10
+Small Blind : Folds
+Big Blind : Return uncalled portion of bet $0.38
+Big Blind : Does not show [8c 5c] (Three of a kind)
+Big Blind : Hand result $0.57
+*** SUMMARY ***
+Total Pot($0.60)
+Board [8d Qs 8h  ]
+Seat+1: Small Blind Folded on the FLOP
+Seat+2: Big Blind $0.57 [Does not show]
+Seat+5: UTG Folded before the FLOP
+Seat+6: Dealer Folded before the FLOP
+
+
+Ignition Hand #4931554547 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:33:16
+Seat 1: Dealer ($11.20 in chips)
+Seat 2: Small Blind ($10.27 in chips)
+Seat 3: Big Blind ($10 in chips)
+Seat 5: UTG [ME] ($10.06 in chips)
+Seat 6: UTG+1 ($32.14 in chips)
+Dealer : Set dealer [1]
+Small Blind : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+Dealer : Card dealt to a spot [9h Qs]
+Small Blind : Card dealt to a spot [7c Js]
+Big Blind : Card dealt to a spot [4h 3d]
+UTG [ME] : Card dealt to a spot [7h 6d]
+UTG+1 : Card dealt to a spot [As 2c]
+UTG [ME] : Folds
+UTG+1 : Folds
+Dealer : Folds
+Small Blind : Calls $0.05
+Big Blind : Checks
+*** FLOP *** [Jh Ks 5c]
+Small Blind : Checks
+Big Blind : Checks
+*** TURN *** [Jh Ks 5c] [Jd]
+Small Blind : Checks
+Big Blind : Checks
+*** RIVER *** [Jh Ks 5c Jd] [9c]
+Small Blind : Bets $0.10
+Big Blind : Folds
+Small Blind : Return uncalled portion of bet $0.10
+Small Blind : Does not show [7c Js] (Three of a kind)
+Small Blind : Hand result $0.19
+*** SUMMARY ***
+Total Pot($0.20)
+Board [Jh Ks 5c Jd 9c]
+Seat+1: Dealer Folded before the FLOP
+Seat+2: Small Blind $0.19 [Does not show]
+Seat+3: Big Blind Folded on the RIVER
+Seat+5: UTG Folded before the FLOP
+Seat+6: UTG+1 Folded before the FLOP
+
+
+Ignition Hand #4931554742 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:34:22
+Seat 1: UTG+2 ($11.20 in chips)
+Seat 2: Dealer ($10.36 in chips)
+Seat 3: Small Blind ($9.90 in chips)
+Seat 4: Big Blind ($10 in chips)
+Seat 5: UTG [ME] ($10.06 in chips)
+Seat 6: UTG+1 ($32.14 in chips)
+Dealer : Set dealer [2]
+Small Blind : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+UTG+2 : Card dealt to a spot [8d 5c]
+Dealer : Card dealt to a spot [Jc 4d]
+Small Blind : Card dealt to a spot [Qs 5h]
+Big Blind : Card dealt to a spot [Td 2c]
+UTG [ME] : Card dealt to a spot [Ad 3h]
+UTG+1 : Card dealt to a spot [8s 7d]
+UTG [ME] : Folds
+UTG+1 : Folds
+UTG+2 : Folds
+Dealer : Folds
+Small Blind : Folds
+Big Blind : Does not show [Td 2c] (High Card)
+Big Blind : Hand result $0.15
+*** SUMMARY ***
+Total Pot($0.15)
+Seat+1: UTG+2 Folded before the FLOP
+Seat+2: Dealer Folded before the FLOP
+Seat+3: Small Blind Folded before the FLOP
+Seat+4: Big Blind $0.15 [Does not show]
+Seat+5: UTG Folded before the FLOP
+Seat+6: UTG+1 Folded before the FLOP
+
+
+Ignition Hand #4931554822 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:34:51
+Seat 1: UTG+1 ($11.20 in chips)
+Seat 2: UTG+2 ($10.36 in chips)
+Seat 3: Dealer ($9.85 in chips)
+Seat 4: Small Blind ($10.05 in chips)
+Seat 5: Big Blind [ME] ($10.06 in chips)
+Seat 6: UTG ($32.14 in chips)
+Dealer : Set dealer [3]
+Small Blind : Small Blind $0.05
+Big Blind [ME] : Big blind $0.10
+*** HOLE CARDS ***
+UTG+1 : Card dealt to a spot [As 5h]
+UTG+2 : Card dealt to a spot [Qh 5c]
+Dealer : Card dealt to a spot [4d Jc]
+Small Blind : Card dealt to a spot [Jd Td]
+Big Blind [ME] : Card dealt to a spot [8c 8d]
+UTG : Card dealt to a spot [8h 6c]
+UTG : Folds
+UTG+1 : Folds
+UTG+2 : Folds
+Dealer : Folds
+Small Blind : Raises $0.25 to $0.30
+Big Blind [ME] : Raises $0.55 to $0.65
+Small Blind : Calls $0.35
+*** FLOP *** [2d 4c 7s]
+Small Blind : Checks
+Big Blind [ME] : Bets $0.85
+Small Blind : Calls $0.85
+*** TURN *** [2d 4c 7s] [8s]
+Small Blind : Checks
+Big Blind [ME] : Bets $1.75
+Small Blind : Folds
+Big Blind [ME] : Return uncalled portion of bet $1.75
+Small Blind : Table deposit $1.45
+Big Blind [ME] : Does not show [8c 8d] (Three of a kind)
+Big Blind [ME] : Hand result $2.85
+*** SUMMARY ***
+Total Pot($3)
+Board [2d 4c 7s 8s ]
+Seat+1: UTG+1 Folded before the FLOP
+Seat+2: UTG+2 Folded before the FLOP
+Seat+3: Dealer Folded before the FLOP
+Seat+4: Small Blind Folded on the TURN
+Seat+5: Big Blind $2.85 [Does not show]
+Seat+6: UTG Folded before the FLOP
+
+
+Ignition Hand #4931555107 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:36:25
+Seat 1: UTG ($11.20 in chips)
+Seat 2: UTG+1 ($10.36 in chips)
+Seat 3: UTG+2 ($9.85 in chips)
+Seat 4: Dealer ($10 in chips)
+Seat 5: Small Blind [ME] ($11.41 in chips)
+Seat 6: Big Blind ($32.14 in chips)
+Dealer : Set dealer [4]
+Small Blind [ME] : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+UTG : Card dealt to a spot [7s 8s]
+UTG+1 : Card dealt to a spot [2d 6c]
+UTG+2 : Card dealt to a spot [9s 5s]
+Dealer : Card dealt to a spot [6h Kh]
+Small Blind [ME] : Card dealt to a spot [As 7c]
+Big Blind : Card dealt to a spot [4c 8h]
+UTG : Raises $0.22 to $0.22
+UTG+1 : Folds
+UTG+2 : Folds
+Dealer : Folds
+Small Blind [ME] : Folds
+Big Blind : Folds (timeout)
+Big Blind : Seat sit out
+UTG : Return uncalled portion of bet $0.12
+UTG : Does not show [7s 8s] (High Card)
+UTG : Hand result $0.25
+*** SUMMARY ***
+Total Pot($0.25)
+Seat+1: UTG $0.25 [Does not show]
+Seat+2: UTG+1 Folded before the FLOP
+Seat+3: UTG+2 Folded before the FLOP
+Seat+4: Dealer Folded before the FLOP
+Seat+5: Small Blind Folded before the FLOP
+Seat+6: Big Blind Folded before the FLOP
+
+
+Ignition Hand #4931555225 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:37:05
+Seat 1: Big Blind ($11.35 in chips)
+Seat 2: UTG ($10.36 in chips)
+Seat 3: UTG+1 ($9.85 in chips)
+Seat 4: UTG+2 ($10 in chips)
+Seat 5: Dealer [ME] ($11.36 in chips)
+Dealer [ME] : Set dealer [5]
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+Big Blind : Card dealt to a spot [As 4h]
+UTG : Card dealt to a spot [6c 5h]
+UTG+1 : Card dealt to a spot [Ts 2d]
+UTG+2 : Card dealt to a spot [2h Tc]
+Dealer [ME] : Card dealt to a spot [Ac 6d]
+Seat re-join
+UTG : Folds
+UTG+1 : Folds
+UTG+2 : Folds
+Dealer [ME] : Raises $0.28 to $0.28
+Big Blind : Folds
+Dealer [ME] : Return uncalled portion of bet $0.18
+Dealer [ME] : Does not show [Ac 6d] (High Card)
+Dealer [ME] : Hand result $0.20
+*** SUMMARY ***
+Total Pot($0.20)
+Seat+1: Big Blind Folded before the FLOP
+Seat+2: UTG Folded before the FLOP
+Seat+3: UTG+1 Folded before the FLOP
+Seat+4: UTG+2 Folded before the FLOP
+Seat+5: Dealer $0.20 [Does not show]
+
+
+Ignition Hand #4931555325 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:37:36
+Seat 1: Small Blind ($11.25 in chips)
+Seat 2: Big Blind ($10.36 in chips)
+Seat 3: UTG ($9.85 in chips)
+Seat 4: UTG+1 ($10 in chips)
+Seat 5: UTG+2 [ME] ($11.46 in chips)
+Set dealer [%SeatNo%]
+Small Blind : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+Small Blind : Card dealt to a spot [7h 2d]
+Big Blind : Card dealt to a spot [6c 3d]
+UTG : Card dealt to a spot [Kh As]
+UTG+1 : Card dealt to a spot [3h 4s]
+UTG+2 [ME] : Card dealt to a spot [9s Js]
+UTG : Raises $0.30 to $0.30
+UTG+1 : Folds
+UTG+2 [ME] : Calls $0.30
+Small Blind : Folds
+Big Blind : Folds
+*** FLOP *** [Jc 9d Ad]
+UTG : Bets $0.54
+UTG+2 [ME] : Calls $0.54
+*** TURN *** [Jc 9d Ad] [2c]
+UTG : Checks
+UTG+2 [ME] : Bets $1
+UTG : Calls $1
+*** RIVER *** [Jc 9d Ad 2c] [Tc]
+UTG : Checks
+UTG+2 [ME] : Checks
+UTG : Showdown [As Ad Kh Jc Tc] (One pair)
+UTG+2 [ME] : Showdown [Js Jc 9s 9d Ad] (Two pair)
+UTG+2 [ME] : Hand result $3.64
+*** SUMMARY ***
+Total Pot($3.83)
+Board [Jc 9d Ad 2c Tc]
+Seat+1: Small Blind Folded before the FLOP
+Seat+2: Big Blind Folded before the FLOP
+Seat+3: UTG  lost with One pair [Kh As-As Ad Kh Jc Tc]
+Seat+4: UTG+1 Folded before the FLOP
+Seat+5: UTG+2 $3.64  with Two pair [9s Js-Js Jc 9s 9d Ad]
+
+
+Ignition Hand #4931555646 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:39:18
+Seat 1: Dealer ($11.20 in chips)
+Seat 2: Small Blind ($10.26 in chips)
+Seat 3: Big Blind ($8.01 in chips)
+Seat 4: UTG ($10 in chips)
+Seat 5: UTG+1 [ME] ($13.26 in chips)
+Dealer : Set dealer [1]
+Small Blind : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+Dealer : Card dealt to a spot [Kd 9h]
+Small Blind : Card dealt to a spot [4h Ac]
+Big Blind : Card dealt to a spot [7s Kc]
+UTG : Card dealt to a spot [Ts Tc]
+UTG+1 [ME] : Card dealt to a spot [5d 3h]
+UTG : Raises $0.22 to $0.22
+UTG+1 [ME] : Folds
+Dealer : Folds
+Small Blind : Folds
+Big Blind : Folds
+UTG : Return uncalled portion of bet $0.12
+UTG : Does not show [Ts Tc] (High Card)
+UTG : Hand result $0.25
+Big Blind : Table deposit $2.09
+*** SUMMARY ***
+Total Pot($0.25)
+Seat+1: Dealer Folded before the FLOP
+Seat+2: Small Blind Folded before the FLOP
+Seat+3: Big Blind Folded before the FLOP
+Seat+4: UTG $0.25 [Does not show]
+Seat+5: UTG+1 Folded before the FLOP
+
+
+Ignition Hand #4931555704 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:39:40
+Seat 1: UTG+1 ($11.20 in chips)
+Seat 2: Dealer ($10.21 in chips)
+Seat 3: Small Blind ($10 in chips)
+Seat 4: Big Blind ($10.15 in chips)
+Seat 5: UTG [ME] ($13.26 in chips)
+Dealer : Set dealer [2]
+Small Blind : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+UTG+1 : Card dealt to a spot [Jd 8s]
+Dealer : Card dealt to a spot [9h 9s]
+Small Blind : Card dealt to a spot [Kh 3s]
+Big Blind : Card dealt to a spot [6d Ah]
+UTG [ME] : Card dealt to a spot [Qc 4d]
+UTG [ME] : Folds
+UTG+1 : Folds
+Dealer : Raises $0.30 to $0.30
+Small Blind : Folds
+Big Blind : Folds
+Dealer : Return uncalled portion of bet $0.20
+Dealer : Does not show [9h 9s] (High Card)
+Dealer : Hand result $0.25
+*** SUMMARY ***
+Total Pot($0.25)
+Seat+1: UTG+1 Folded before the FLOP
+Seat+2: Dealer $0.25 [Does not show]
+Seat+3: Small Blind Folded before the FLOP
+Seat+4: Big Blind Folded before the FLOP
+Seat+5: UTG Folded before the FLOP
+
+
+Ignition Hand #4931555789 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:40:04
+Seat 1: UTG ($11.20 in chips)
+Seat 2: UTG+1 ($10.36 in chips)
+Seat 3: Dealer ($9.95 in chips)
+Seat 4: Small Blind ($10.05 in chips)
+Seat 5: Big Blind [ME] ($13.26 in chips)
+Dealer : Set dealer [3]
+Small Blind : Small Blind $0.05
+Big Blind [ME] : Big blind $0.10
+*** HOLE CARDS ***
+UTG : Card dealt to a spot [5h 9s]
+UTG+1 : Card dealt to a spot [8c As]
+Dealer : Card dealt to a spot [4c 9d]
+Small Blind : Card dealt to a spot [6s Ah]
+Big Blind [ME] : Card dealt to a spot [Kh Td]
+UTG : Folds
+UTG+1 : Folds
+Dealer : Folds
+Small Blind : Raises $0.25 to $0.30
+Big Blind [ME] : Raises $0.55 to $0.65
+Small Blind : Raises $1.65 to $1.95
+Big Blind [ME] : Folds
+Small Blind : Return uncalled portion of bet $1.30
+Small Blind : Does not show [6s Ah] (High Card)
+Small Blind : Hand result $1.30
+*** SUMMARY ***
+Total Pot($1.30)
+Seat+1: UTG Folded before the FLOP
+Seat+2: UTG+1 Folded before the FLOP
+Seat+3: Dealer Folded before the FLOP
+Seat+4: Small Blind $1.30 [Does not show]
+Seat+5: Big Blind Folded before the FLOP
+
+
+Ignition Hand #4931555906 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:40:45
+Seat 1: UTG ($11.20 in chips)
+Seat 2: UTG+1 ($10.36 in chips)
+Seat 3: UTG+2 ($9.95 in chips)
+Seat 4: Dealer ($10.70 in chips)
+Seat 5: Small Blind [ME] ($12.61 in chips)
+Seat 6: Big Blind ($32.04 in chips)
+Dealer : Set dealer [4]
+Small Blind [ME] : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+UTG : Card dealt to a spot [7c Ks]
+UTG+1 : Card dealt to a spot [8d 5c]
+UTG+2 : Card dealt to a spot [Th 2d]
+Dealer : Card dealt to a spot [Qh 4d]
+Small Blind [ME] : Card dealt to a spot [8c Jd]
+Big Blind : Card dealt to a spot [6h 9c]
+UTG : Folds
+UTG+1 : Folds
+UTG+2 : Folds
+Dealer : Raises $0.25 to $0.25
+Small Blind [ME] : Folds
+Big Blind : Folds
+Dealer : Return uncalled portion of bet $0.15
+Dealer : Does not show [Qh 4d] (High Card)
+Dealer : Hand result $0.25
+*** SUMMARY ***
+Total Pot($0.25)
+Seat+1: UTG Folded before the FLOP
+Seat+2: UTG+1 Folded before the FLOP
+Seat+3: UTG+2 Folded before the FLOP
+Seat+4: Dealer $0.25 [Does not show]
+Seat+5: Small Blind Folded before the FLOP
+Seat+6: Big Blind Folded before the FLOP
+
+
+Ignition Hand #4931555959 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:41:00
+Seat 1: Big Blind ($11.20 in chips)
+Seat 2: UTG ($10.36 in chips)
+Seat 3: UTG+1 ($9.95 in chips)
+Seat 4: UTG+2 ($10.85 in chips)
+Seat 5: Dealer [ME] ($12.56 in chips)
+Seat 6: Small Blind ($31.94 in chips)
+Dealer [ME] : Set dealer [5]
+Small Blind : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+Big Blind : Card dealt to a spot [Ts Qc]
+UTG : Card dealt to a spot [Kh Tc]
+UTG+1 : Card dealt to a spot [5s 9d]
+UTG+2 : Card dealt to a spot [Kc 3c]
+Dealer [ME] : Card dealt to a spot [Td 4h]
+Small Blind : Card dealt to a spot [Js 6h]
+UTG : Folds
+UTG+1 : Folds
+UTG+2 : Raises $0.24 to $0.24
+Dealer [ME] : Folds
+Small Blind : Folds
+Big Blind : Folds
+UTG+2 : Return uncalled portion of bet $0.14
+UTG+2 : Does not show [Kc 3c] (High Card)
+UTG+2 : Hand result $0.25
+*** SUMMARY ***
+Total Pot($0.25)
+Seat+1: Big Blind Folded before the FLOP
+Seat+2: UTG Folded before the FLOP
+Seat+3: UTG+1 Folded before the FLOP
+Seat+4: UTG+2 $0.25 [Does not show]
+Seat+5: Dealer Folded before the FLOP
+Seat+6: Small Blind Folded before the FLOP
+
+
+Ignition Hand #4931556050 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:41:32
+Seat 1: Small Blind ($11.10 in chips)
+Seat 2: Big Blind ($10.36 in chips)
+Seat 3: UTG ($9.95 in chips)
+Seat 4: UTG+1 ($11 in chips)
+Seat 5: UTG+2 [ME] ($12.56 in chips)
+Seat 6: Dealer ($31.89 in chips)
+Dealer : Set dealer [6]
+Small Blind : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+Small Blind : Card dealt to a spot [2h 9d]
+Big Blind : Card dealt to a spot [Kd 8d]
+UTG : Card dealt to a spot [Tc Kc]
+UTG+1 : Card dealt to a spot [Ah Qh]
+UTG+2 [ME] : Card dealt to a spot [6d 3h]
+Dealer : Card dealt to a spot [3c Jc]
+UTG : Raises $0.30 to $0.30
+UTG+1 : Raises $0.80 to $0.80
+UTG+2 [ME] : Folds
+Dealer : Folds
+Small Blind : Folds
+Big Blind : Folds
+UTG : Calls $0.50
+*** FLOP *** [4s 9c 7c]
+UTG : Checks
+UTG+1 : Checks
+*** TURN *** [4s 9c 7c] [Jd]
+UTG : Bets $1.25
+UTG+1 : Folds
+UTG : Return uncalled portion of bet $1.25
+UTG : Does not show [Tc Kc] (High Card)
+UTG : Hand result $1.67
+*** SUMMARY ***
+Total Pot($1.75)
+Board [4s 9c 7c Jd ]
+Seat+1: Small Blind Folded before the FLOP
+Seat+2: Big Blind Folded before the FLOP
+Seat+3: UTG $1.67 [Does not show]
+Seat+4: UTG+1 Folded on the TURN
+Seat+5: UTG+2 Folded before the FLOP
+Seat+6: Dealer Folded before the FLOP
+
+
+Ignition Hand #4931556204 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:42:24
+Seat 1: Dealer ($11.05 in chips)
+Seat 2: Small Blind ($10.26 in chips)
+Seat 3: Big Blind ($10.82 in chips)
+Seat 4: UTG ($10.20 in chips)
+Seat 5: UTG+1 [ME] ($12.56 in chips)
+Seat 6: UTG+2 ($31.89 in chips)
+Dealer : Set dealer [1]
+Small Blind : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+Dealer : Card dealt to a spot [7h Kd]
+Small Blind : Card dealt to a spot [Qc Jd]
+Big Blind : Card dealt to a spot [3s 8s]
+UTG : Card dealt to a spot [8d 4h]
+UTG+1 [ME] : Card dealt to a spot [Kh Ks]
+UTG+2 : Card dealt to a spot [9d 6h]
+UTG : Folds
+UTG+1 [ME] : Raises $0.30 to $0.30
+UTG+2 : Folds
+Dealer : Folds
+Small Blind : Folds
+Big Blind : Folds
+UTG+1 [ME] : Return uncalled portion of bet $0.20
+UTG+1 [ME] : Does not show [Kh Ks] (High Card)
+UTG+1 [ME] : Hand result $0.25
+*** SUMMARY ***
+Total Pot($0.25)
+Seat+1: Dealer Folded before the FLOP
+Seat+2: Small Blind Folded before the FLOP
+Seat+3: Big Blind Folded before the FLOP
+Seat+4: UTG Folded before the FLOP
+Seat+5: UTG+1 $0.25 [Does not show]
+Seat+6: UTG+2 Folded before the FLOP
+
+
+Ignition Hand #4931556280 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:42:50
+Seat 1: UTG+2 ($11.05 in chips)
+Seat 2: Dealer ($10.21 in chips)
+Seat 3: Small Blind ($10.72 in chips)
+Seat 4: Big Blind ($10.20 in chips)
+Seat 5: UTG [ME] ($12.71 in chips)
+Seat 6: UTG+1 ($31.89 in chips)
+Dealer : Set dealer [2]
+Small Blind : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+UTG+2 : Card dealt to a spot [Ks 3s]
+Dealer : Card dealt to a spot [7d 7h]
+Small Blind : Card dealt to a spot [Kd 3h]
+Big Blind : Card dealt to a spot [3c Ts]
+UTG [ME] : Card dealt to a spot [Tc Jd]
+UTG+1 : Card dealt to a spot [5h 4d]
+UTG [ME] : Folds
+UTG+1 : Folds
+UTG+2 : Folds
+Dealer : Raises $0.30 to $0.30
+Small Blind : Folds
+Big Blind : Folds
+Dealer : Return uncalled portion of bet $0.20
+Dealer : Does not show [7d 7h] (High Card)
+Dealer : Hand result $0.25
+*** SUMMARY ***
+Total Pot($0.25)
+Seat+1: UTG+2 Folded before the FLOP
+Seat+2: Dealer $0.25 [Does not show]
+Seat+3: Small Blind Folded before the FLOP
+Seat+4: Big Blind Folded before the FLOP
+Seat+5: UTG Folded before the FLOP
+Seat+6: UTG+1 Folded before the FLOP
+
+
+Ignition Hand #4931556353 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:43:15
+Seat 1: UTG+1 ($11.05 in chips)
+Seat 2: UTG+2 ($10.36 in chips)
+Seat 3: Dealer ($10.67 in chips)
+Seat 4: Small Blind ($10.10 in chips)
+Seat 5: Big Blind [ME] ($12.71 in chips)
+Seat 6: UTG ($31.89 in chips)
+Dealer : Set dealer [3]
+Small Blind : Small Blind $0.05
+Big Blind [ME] : Big blind $0.10
+*** HOLE CARDS ***
+UTG+1 : Card dealt to a spot [3c 7c]
+UTG+2 : Card dealt to a spot [Kh 9c]
+Dealer : Card dealt to a spot [Kd Js]
+Small Blind : Card dealt to a spot [7d Qc]
+Big Blind [ME] : Card dealt to a spot [Qs 3s]
+UTG : Card dealt to a spot [8d Jd]
+UTG : Folds
+UTG+1 : Folds
+UTG+2 : Folds
+Dealer : Raises $0.30 to $0.30
+Small Blind : Folds
+Big Blind [ME] : Folds
+Dealer : Return uncalled portion of bet $0.20
+Dealer : Does not show [Kd Js] (High Card)
+Dealer : Hand result $0.25
+*** SUMMARY ***
+Total Pot($0.25)
+Seat+1: UTG+1 Folded before the FLOP
+Seat+2: UTG+2 Folded before the FLOP
+Seat+3: Dealer $0.25 [Does not show]
+Seat+4: Small Blind Folded before the FLOP
+Seat+5: Big Blind Folded before the FLOP
+Seat+6: UTG Folded before the FLOP
+
+
+Ignition Hand #4931556462 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:43:49
+Seat 1: UTG ($11.05 in chips)
+Seat 2: UTG+1 ($10.36 in chips)
+Seat 3: UTG+2 ($10.82 in chips)
+Seat 4: Dealer ($10.05 in chips)
+Seat 5: Small Blind [ME] ($12.61 in chips)
+Seat 6: Big Blind ($31.89 in chips)
+Dealer : Set dealer [4]
+Small Blind [ME] : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+UTG : Card dealt to a spot [4d 5s]
+UTG+1 : Card dealt to a spot [Qd 8d]
+UTG+2 : Card dealt to a spot [Ts Js]
+Dealer : Card dealt to a spot [2d 3h]
+Small Blind [ME] : Card dealt to a spot [4c Ac]
+Big Blind : Card dealt to a spot [5c Ad]
+UTG : Folds
+UTG+1 : Folds
+UTG+2 : Raises $0.25 to $0.25
+Dealer : Folds
+Small Blind [ME] : Raises $0.95 to $1
+Big Blind : Folds
+UTG+2 : Calls $0.75
+*** FLOP *** [9d 2s 6d]
+Small Blind [ME] : Checks
+UTG+2 : Checks
+*** TURN *** [9d 2s 6d] [Qc]
+Small Blind [ME] : Checks
+UTG+2 : Checks
+*** RIVER *** [9d 2s 6d Qc] [4h]
+Small Blind [ME] : Checks
+UTG+2 : Checks
+Small Blind [ME] : Showdown [4h 4c Ac Qc 9d] (One pair)
+UTG+2 : Mucks [Ts Js] (High Card)
+Small Blind [ME] : Hand result $2
+*** SUMMARY ***
+Total Pot($2.10)
+Board [9d 2s 6d Qc 4h]
+Seat+1: UTG Folded before the FLOP
+Seat+2: UTG+1 Folded before the FLOP
+Seat+3: UTG+2  [Mucked] [Ts Js]
+Seat+4: Dealer Folded before the FLOP
+Seat+5: Small Blind $2  with One pair [4c Ac-4h 4c Ac Qc 9d]
+Seat+6: Big Blind Folded before the FLOP
+
+
+Ignition Hand #4931556803 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:45:40
+Seat 1: Big Blind ($11.05 in chips)
+Seat 2: UTG ($10.36 in chips)
+Seat 3: UTG+1 ($9.82 in chips)
+Seat 4: UTG+2 ($10.05 in chips)
+Seat 5: Dealer [ME] ($13.61 in chips)
+Seat 6: Small Blind ($31.79 in chips)
+Dealer [ME] : Set dealer [5]
+Small Blind : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+Big Blind : Card dealt to a spot [9h Kc]
+UTG : Card dealt to a spot [8s 9d]
+UTG+1 : Card dealt to a spot [9s Kh]
+UTG+2 : Card dealt to a spot [8c 4d]
+Dealer [ME] : Card dealt to a spot [As 9c]
+Small Blind : Card dealt to a spot [5s 7s]
+UTG : Folds
+UTG+1 : Folds
+UTG+2 : Folds
+Dealer [ME] : Raises $0.28 to $0.28
+Small Blind : Folds
+Big Blind : Calls $0.18
+*** FLOP *** [2c 8d 6s]
+Big Blind : Checks
+Dealer [ME] : Bets $0.20
+Big Blind : Folds
+Dealer [ME] : Return uncalled portion of bet $0.20
+Dealer [ME] : Does not show [As 9c] (High Card)
+Dealer [ME] : Hand result $0.58
+UTG+1 : Table deposit $0.18
+*** SUMMARY ***
+Total Pot($0.61)
+Board [2c 8d 6s  ]
+Seat+1: Big Blind Folded on the FLOP
+Seat+2: UTG Folded before the FLOP
+Seat+3: UTG+1 Folded before the FLOP
+Seat+4: UTG+2 Folded before the FLOP
+Seat+5: Dealer $0.58 [Does not show]
+Seat+6: Small Blind Folded before the FLOP
+
+
+Ignition Hand #4931556956 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:46:23
+Seat 1: Small Blind ($10.77 in chips)
+Seat 2: Big Blind ($10.36 in chips)
+Seat 3: UTG ($10 in chips)
+Seat 4: UTG+1 ($10.05 in chips)
+Seat 5: UTG+2 [ME] ($13.91 in chips)
+Seat 6: Dealer ($31.74 in chips)
+Dealer : Set dealer [6]
+Small Blind : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+Small Blind : Card dealt to a spot [Ts Ad]
+Big Blind : Card dealt to a spot [6s 2s]
+UTG : Card dealt to a spot [Jd 5d]
+UTG+1 : Card dealt to a spot [Qs 4h]
+UTG+2 [ME] : Card dealt to a spot [Qh 9c]
+Dealer : Card dealt to a spot [Jh 4s]
+UTG : Folds
+UTG+1 : Folds
+UTG+2 [ME] : Folds
+Dealer : Folds
+Small Blind : Raises $0.25 to $0.30
+Big Blind : Folds
+Small Blind : Return uncalled portion of bet $0.20
+Small Blind : Does not show [Ts Ad] (High Card)
+Small Blind : Hand result $0.20
+*** SUMMARY ***
+Total Pot($0.20)
+Seat+1: Small Blind $0.20 [Does not show]
+Seat+2: Big Blind Folded before the FLOP
+Seat+3: UTG Folded before the FLOP
+Seat+4: UTG+1 Folded before the FLOP
+Seat+5: UTG+2 Folded before the FLOP
+Seat+6: Dealer Folded before the FLOP
+
+
+Ignition Hand #4931557074 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:47:02
+Seat 1: Dealer ($10.87 in chips)
+Seat 2: Small Blind ($10.26 in chips)
+Seat 3: Big Blind ($10 in chips)
+Seat 4: UTG ($10.05 in chips)
+Seat 5: UTG+1 [ME] ($13.91 in chips)
+Seat 6: UTG+2 ($31.74 in chips)
+Dealer : Set dealer [1]
+Small Blind : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+Dealer : Card dealt to a spot [7d 5h]
+Small Blind : Card dealt to a spot [8c 5s]
+Big Blind : Card dealt to a spot [2d Jd]
+UTG : Card dealt to a spot [6c 6h]
+UTG+1 [ME] : Card dealt to a spot [3d Jh]
+UTG+2 : Card dealt to a spot [Jc 8d]
+UTG : Raises $0.20 to $0.20
+UTG+1 [ME] : Folds
+UTG+2 : Folds
+Dealer : Folds
+Small Blind : Folds
+Big Blind : Calls $0.10
+*** FLOP *** [2h 3h Th]
+Big Blind : Checks
+UTG : Checks
+*** TURN *** [2h 3h Th] [8h]
+Big Blind : Checks
+UTG : Checks
+*** RIVER *** [2h 3h Th 8h] [Js]
+Big Blind : Bets $0.32
+UTG : Calls $0.32
+Big Blind : Showdown [Js Jd 2h 2d Th] (Two pair)
+UTG : Showdown [Th 8h 6h 3h 2h] (Flush)
+UTG : Hand result $1.04
+*** SUMMARY ***
+Total Pot($1.09)
+Board [2h 3h Th 8h Js]
+Seat+1: Dealer Folded before the FLOP
+Seat+2: Small Blind Folded before the FLOP
+Seat+3: Big Blind  lost with Two pair [2d Jd-Js Jd 2h 2d Th]
+Seat+4: UTG $1.04  with Flush [6c 6h-Th 8h 6h 3h 2h]
+Seat+5: UTG+1 Folded before the FLOP
+Seat+6: UTG+2 Folded before the FLOP
+
+
+Ignition Hand #4931557240 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:47:55
+Seat 1: UTG+2 ($10.87 in chips)
+Seat 2: Dealer ($10.21 in chips)
+Seat 3: Small Blind ($9.48 in chips)
+Seat 4: Big Blind ($10.57 in chips)
+Seat 5: UTG [ME] ($13.91 in chips)
+Seat 6: UTG+1 ($31.74 in chips)
+Dealer : Set dealer [2]
+Small Blind : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+UTG+2 : Card dealt to a spot [Jc 7s]
+Dealer : Card dealt to a spot [7h Th]
+Small Blind : Card dealt to a spot [Ts 9c]
+Big Blind : Card dealt to a spot [Qs 6c]
+UTG [ME] : Card dealt to a spot [5s 3s]
+UTG+1 : Card dealt to a spot [8d Jh]
+UTG [ME] : Folds
+UTG+1 : Folds
+UTG+2 : Folds
+Dealer : Raises $0.30 to $0.30
+Small Blind : Folds
+Big Blind : Folds
+Dealer : Return uncalled portion of bet $0.20
+Dealer : Does not show [7h Th] (High Card)
+Dealer : Hand result $0.25
+Small Blind : Table deposit $0.57
+*** SUMMARY ***
+Total Pot($0.25)
+Seat+1: UTG+2 Folded before the FLOP
+Seat+2: Dealer $0.25 [Does not show]
+Seat+3: Small Blind Folded before the FLOP
+Seat+4: Big Blind Folded before the FLOP
+Seat+5: UTG Folded before the FLOP
+Seat+6: UTG+1 Folded before the FLOP
+
+
+Ignition Hand #4931557348 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:48:33
+Seat 1: UTG+1 ($10.87 in chips)
+Seat 2: UTG+2 ($10.36 in chips)
+Seat 3: Dealer ($10 in chips)
+Seat 4: Small Blind ($10.47 in chips)
+Seat 5: Big Blind [ME] ($13.91 in chips)
+Seat 6: UTG ($31.74 in chips)
+Dealer : Set dealer [3]
+Small Blind : Small Blind $0.05
+Big Blind [ME] : Big blind $0.10
+*** HOLE CARDS ***
+UTG+1 : Card dealt to a spot [4s 3d]
+UTG+2 : Card dealt to a spot [Tc 2h]
+Dealer : Card dealt to a spot [7s Th]
+Small Blind : Card dealt to a spot [9h As]
+Big Blind [ME] : Card dealt to a spot [Ks Ah]
+UTG : Card dealt to a spot [Qs 6h]
+UTG : Folds
+UTG+1 : Folds
+UTG+2 : Folds
+Dealer : Folds
+Small Blind : Raises $0.25 to $0.30
+Big Blind [ME] : Raises $0.55 to $0.65
+Small Blind : Calls $0.35
+*** FLOP *** [5h 6c 2c]
+Small Blind : Checks
+Big Blind [ME] : Checks
+*** TURN *** [5h 6c 2c] [Jh]
+Small Blind : Checks
+Big Blind [ME] : Bets $0.75
+Small Blind : Folds
+Big Blind [ME] : Return uncalled portion of bet $0.75
+Small Blind : Table deposit $0.18
+Big Blind [ME] : Does not show [Ks Ah] (High Card)
+Big Blind [ME] : Hand result $1.24
+*** SUMMARY ***
+Total Pot($1.30)
+Board [5h 6c 2c Jh ]
+Seat+1: UTG+1 Folded before the FLOP
+Seat+2: UTG+2 Folded before the FLOP
+Seat+3: Dealer Folded before the FLOP
+Seat+4: Small Blind Folded on the TURN
+Seat+5: Big Blind $1.24 [Does not show]
+Seat+6: UTG Folded before the FLOP
+
+
+Ignition Hand #4931557554 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:49:43
+Seat 1: UTG ($10.87 in chips)
+Seat 2: UTG+1 ($10.36 in chips)
+Seat 3: UTG+2 ($10 in chips)
+Seat 4: Dealer ($10 in chips)
+Seat 5: Small Blind [ME] ($14.50 in chips)
+Seat 6: Big Blind ($31.74 in chips)
+Dealer : Set dealer [4]
+Small Blind [ME] : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+UTG : Card dealt to a spot [9c 8c]
+UTG+1 : Card dealt to a spot [7d Qh]
+UTG+2 : Card dealt to a spot [9s 4c]
+Dealer : Card dealt to a spot [Tc Qd]
+Small Blind [ME] : Card dealt to a spot [Ah 5h]
+Big Blind : Card dealt to a spot [Ks 4h]
+UTG : Raises $0.22 to $0.22
+UTG+1 : Folds
+UTG+2 : Folds
+Dealer : Folds
+Small Blind [ME] : Raises $0.95 to $1
+Big Blind : Folds
+UTG : Folds
+Small Blind [ME] : Return uncalled portion of bet $0.78
+Small Blind [ME] : Does not show [Ah 5h] (High Card)
+Small Blind [ME] : Hand result $0.54
+*** SUMMARY ***
+Total Pot($0.54)
+Seat+1: UTG Folded before the FLOP
+Seat+2: UTG+1 Folded before the FLOP
+Seat+3: UTG+2 Folded before the FLOP
+Seat+4: Dealer Folded before the FLOP
+Seat+5: Small Blind $0.54 [Does not show]
+Seat+6: Big Blind Folded before the FLOP
+
+
+Ignition Hand #4931557647 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:50:14
+Seat 1: Big Blind ($10.65 in chips)
+Seat 2: UTG ($10.36 in chips)
+Seat 3: UTG+1 ($10 in chips)
+Seat 4: UTG+2 ($10 in chips)
+Seat 5: Dealer [ME] ($14.82 in chips)
+Seat 6: Small Blind ($31.64 in chips)
+Dealer [ME] : Set dealer [5]
+Small Blind : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+Big Blind : Card dealt to a spot [Ks 7h]
+UTG : Card dealt to a spot [3h 8s]
+UTG+1 : Card dealt to a spot [6s Qs]
+UTG+2 : Card dealt to a spot [8d 7c]
+Dealer [ME] : Card dealt to a spot [Kc Ah]
+Small Blind : Card dealt to a spot [As 9h]
+UTG : Folds
+UTG+1 : Folds
+UTG+2 : Raises $0.24 to $0.24
+Dealer [ME] : Raises $0.60 to $0.60
+Small Blind : Folds
+Big Blind : Folds
+UTG+2 : Raises $1.66 to $1.90
+Dealer [ME] : Calls $1.30
+*** FLOP *** [2d 5s 4h]
+UTG+2 : Bets $0.94
+Dealer [ME] : Calls $0.94
+*** TURN *** [2d 5s 4h] [6d]
+UTG+2 : Checks
+Dealer [ME] : Checks
+*** RIVER *** [2d 5s 4h 6d] [7s]
+UTG+2 : All-in $7.16
+Dealer [ME] : Folds (timeout)
+Dealer [ME] : Seat sit out
+UTG+2 : Return uncalled portion of bet $7.16
+UTG+2 : Does not show [8d 7c] (Straight)
+UTG+2 : Hand result $5.54
+Dealer [ME] : Seat re-join
+*** SUMMARY ***
+Total Pot($5.83)
+Board [2d 5s 4h 6d 7s]
+Seat+1: Big Blind Folded before the FLOP
+Seat+2: UTG Folded before the FLOP
+Seat+3: UTG+1 Folded before the FLOP
+Seat+4: UTG+2 $5.54 [Does not show]
+Seat+5: Dealer Folded on the RIVER
+Seat+6: Small Blind Folded before the FLOP
+
+
+Ignition Hand #4931558335 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:54:07
+Seat 1: UTG+1 ($10.50 in chips)
+Seat 2: Dealer ($10.21 in chips)
+Seat 4: Small Blind ($12.75 in chips)
+Seat 5: Big Blind [ME] ($11.98 in chips)
+Seat 6: UTG ($25.90 in chips)
+Dealer : Set dealer [2]
+Small Blind : Small Blind $0.05
+Big Blind [ME] : Big blind $0.10
+*** HOLE CARDS ***
+UTG+1 : Card dealt to a spot [Kd 5d]
+Dealer : Card dealt to a spot [Jc 2d]
+Small Blind : Card dealt to a spot [6d 2s]
+Big Blind [ME] : Card dealt to a spot [9d 7d]
+UTG : Card dealt to a spot [Qh 4h]
+UTG : Folds
+UTG+1 : Folds
+Seat stand
+Table leave user
+Dealer : Folds
+Small Blind : Folds
+Table enter user
+Seat sit down
+Table deposit $3
+Big Blind [ME] : Does not show [9d 7d] (High Card)
+Big Blind [ME] : Hand result $0.15
+*** SUMMARY ***
+Total Pot($0.15)
+Seat+1: UTG+1 Folded before the FLOP
+Seat+2: Dealer Folded before the FLOP
+Seat+4: Small Blind Folded before the FLOP
+Seat+5: Big Blind $0.15 [Does not show]
+Seat+6: UTG Folded before the FLOP
+
+
+Ignition Hand #4931558399 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:54:28
+Seat 1: UTG ($10.50 in chips)
+Seat 2: UTG+1 ($10.21 in chips)
+Seat 4: Dealer ($12.70 in chips)
+Seat 5: Small Blind [ME] ($12.03 in chips)
+Seat 6: Big Blind ($25.90 in chips)
+Dealer : Set dealer [4]
+Small Blind [ME] : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+UTG : Card dealt to a spot [Ac 7h]
+UTG+1 : Card dealt to a spot [3s Kh]
+Dealer : Card dealt to a spot [8c 2s]
+Small Blind [ME] : Card dealt to a spot [7c 5h]
+Big Blind : Card dealt to a spot [Jd Kd]
+UTG : Folds
+UTG+1 : Folds
+Dealer : Raises $0.25 to $0.25
+Small Blind [ME] : Folds
+Big Blind : Raises $1.05 to $1.15
+Dealer : Folds
+Big Blind : Return uncalled portion of bet $0.90
+Big Blind : Does not show [Jd Kd] (High Card)
+Big Blind : Hand result $0.55
+*** SUMMARY ***
+Total Pot($0.55)
+Seat+1: UTG Folded before the FLOP
+Seat+2: UTG+1 Folded before the FLOP
+Seat+4: Dealer Folded before the FLOP
+Seat+5: Small Blind Folded before the FLOP
+Seat+6: Big Blind $0.55 [Does not show]
+
+
+Ignition Hand #4931558492 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:55:00
+Seat 1: Big Blind ($10.50 in chips)
+Seat 2: UTG ($10.21 in chips)
+Seat 3: UTG+1 ($3 in chips)
+Seat 4: UTG+2 ($12.45 in chips)
+Seat 5: Dealer [ME] ($11.98 in chips)
+Seat 6: Small Blind ($26.20 in chips)
+Dealer [ME] : Set dealer [5]
+Small Blind : Small Blind $0.05
+Big Blind : Big blind $0.10
+UTG+1 : Posts chip $0.10
+*** HOLE CARDS ***
+Big Blind : Card dealt to a spot [8h 6c]
+UTG : Card dealt to a spot [9s 8s]
+UTG+1 : Card dealt to a spot [2h 9c]
+UTG+2 : Card dealt to a spot [Ts Js]
+Dealer [ME] : Card dealt to a spot [Tc 5h]
+Small Blind : Card dealt to a spot [7c Qh]
+UTG : Folds
+UTG+1 : Checks
+UTG+2 : Raises $0.34 to $0.34
+Dealer [ME] : Folds
+Small Blind : Folds
+Big Blind : Folds
+UTG+1 : Calls $0.24
+*** FLOP *** [6h Jh 5c]
+UTG+1 : Checks
+UTG+2 : Checks
+*** TURN *** [6h Jh 5c] [7s]
+UTG+1 : Checks
+UTG+2 : Bets $0.59
+UTG+1 : Folds
+UTG+2 : Return uncalled portion of bet $0.59
+UTG+2 : Does not show [Ts Js] (One pair)
+UTG+2 : Hand result $0.79
+*** SUMMARY ***
+Total Pot($0.83)
+Board [6h Jh 5c 7s ]
+Seat+1: Big Blind Folded before the FLOP
+Seat+2: UTG Folded before the FLOP
+Seat+3: UTG+1 Folded on the TURN
+Seat+4: UTG+2 $0.79 [Does not show]
+Seat+5: Dealer Folded before the FLOP
+Seat+6: Small Blind Folded before the FLOP
+
+
+Ignition Hand #4931558604 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:55:37
+Seat 1: Small Blind ($10.40 in chips)
+Seat 2: Big Blind ($10.21 in chips)
+Seat 3: UTG ($2.66 in chips)
+Seat 4: UTG+1 ($12.90 in chips)
+Seat 5: UTG+2 [ME] ($11.98 in chips)
+Seat 6: Dealer ($26.15 in chips)
+Dealer : Set dealer [6]
+Small Blind : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+Small Blind : Card dealt to a spot [9h Jh]
+Big Blind : Card dealt to a spot [6d 3s]
+UTG : Card dealt to a spot [2s 2c]
+UTG+1 : Card dealt to a spot [9s Ah]
+UTG+2 [ME] : Card dealt to a spot [4d 7d]
+Dealer : Card dealt to a spot [Jd Ks]
+UTG : Calls $0.10
+UTG+1 : Folds
+UTG+2 [ME] : Folds
+Dealer : Raises $0.50 to $0.50
+Small Blind : Folds
+Big Blind : Folds
+UTG : Calls $0.40
+*** FLOP *** [Qd Js 5s]
+UTG : Checks
+Dealer : Bets $0.36
+UTG : Calls $0.36
+*** TURN *** [Qd Js 5s] [9d]
+UTG : Checks
+Dealer : Checks
+*** RIVER *** [Qd Js 5s 9d] [7c]
+UTG : Bets $1.78
+Dealer : Folds
+UTG : Return uncalled portion of bet $1.78
+UTG : Does not show [2s 2c] (One pair)
+UTG : Hand result $1.78
+*** SUMMARY ***
+Total Pot($1.87)
+Board [Qd Js 5s 9d 7c]
+Seat+1: Small Blind Folded before the FLOP
+Seat+2: Big Blind Folded before the FLOP
+Seat+3: UTG $1.78 [Does not show]
+Seat+4: UTG+1 Folded before the FLOP
+Seat+5: UTG+2 Folded before the FLOP
+Seat+6: Dealer Folded on the RIVER
+
+
+Ignition Hand #4931558823 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:56:49
+Seat 1: Dealer ($10.35 in chips)
+Seat 2: Small Blind ($10.11 in chips)
+Seat 3: Big Blind ($3.58 in chips)
+Seat 4: UTG ($12.90 in chips)
+Seat 5: UTG+1 [ME] ($11.98 in chips)
+Seat 6: UTG+2 ($25.29 in chips)
+Dealer : Set dealer [1]
+Small Blind : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+Dealer : Card dealt to a spot [4h 5s]
+Small Blind : Card dealt to a spot [7d Jd]
+Big Blind : Card dealt to a spot [4c 3s]
+UTG : Card dealt to a spot [2s Js]
+UTG+1 [ME] : Card dealt to a spot [Qd 5d]
+UTG+2 : Card dealt to a spot [5c 8h]
+UTG : Folds
+UTG+1 [ME] : Folds
+UTG+2 : Folds
+Dealer : Folds
+Small Blind : Raises $0.25 to $0.30
+Big Blind : Calls $0.20
+*** FLOP *** [Jh Qs 2c]
+Small Blind : Checks
+Big Blind : Checks
+*** TURN *** [Jh Qs 2c] [8c]
+Small Blind : Bets $0.29
+Big Blind : Folds
+Small Blind : Return uncalled portion of bet $0.29
+Small Blind : Does not show [7d Jd] (One pair)
+Small Blind : Hand result $0.57
+*** SUMMARY ***
+Total Pot($0.60)
+Board [Jh Qs 2c 8c ]
+Seat+1: Dealer Folded before the FLOP
+Seat+2: Small Blind $0.57 [Does not show]
+Seat+3: Big Blind Folded on the TURN
+Seat+4: UTG Folded before the FLOP
+Seat+5: UTG+1 Folded before the FLOP
+Seat+6: UTG+2 Folded before the FLOP
+
+
+Ignition Hand #4931558934 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:57:24
+Seat 1: UTG+2 ($10.35 in chips)
+Seat 2: Dealer ($10.38 in chips)
+Seat 3: Small Blind ($3.28 in chips)
+Seat 4: Big Blind ($12.90 in chips)
+Seat 5: UTG [ME] ($11.98 in chips)
+Seat 6: UTG+1 ($25.29 in chips)
+Dealer : Set dealer [2]
+Small Blind : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+UTG+2 : Card dealt to a spot [Ks Qc]
+Dealer : Card dealt to a spot [6h 4h]
+Small Blind : Card dealt to a spot [3h Kc]
+Big Blind : Card dealt to a spot [8c 4c]
+UTG [ME] : Card dealt to a spot [Th Jc]
+UTG+1 : Card dealt to a spot [8d Js]
+UTG [ME] : Raises $0.28 to $0.28
+UTG+1 : Folds
+UTG+2 : Raises $0.75 to $0.75
+Dealer : Folds
+Small Blind : Folds
+Big Blind : Folds
+UTG [ME] : Folds
+UTG+2 : Return uncalled portion of bet $0.47
+UTG+2 : Does not show [Ks Qc] (High Card)
+UTG+2 : Hand result $0.71
+*** SUMMARY ***
+Total Pot($0.71)
+Seat+1: UTG+2 $0.71 [Does not show]
+Seat+2: Dealer Folded before the FLOP
+Seat+3: Small Blind Folded before the FLOP
+Seat+4: Big Blind Folded before the FLOP
+Seat+5: UTG Folded before the FLOP
+Seat+6: UTG+1 Folded before the FLOP
+
+
+Ignition Hand #4931559080 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:58:10
+Seat 1: UTG+1 ($10.78 in chips)
+Seat 2: UTG+2 ($10.38 in chips)
+Seat 3: Dealer ($3.23 in chips)
+Seat 4: Small Blind ($12.80 in chips)
+Seat 5: Big Blind [ME] ($11.70 in chips)
+Seat 6: UTG ($25.29 in chips)
+Dealer : Set dealer [3]
+Small Blind : Small Blind $0.05
+Big Blind [ME] : Big blind $0.10
+*** HOLE CARDS ***
+UTG+1 : Card dealt to a spot [Qh Ac]
+UTG+2 : Card dealt to a spot [7c 9s]
+Dealer : Card dealt to a spot [3s Ts]
+Small Blind : Card dealt to a spot [7h 5d]
+Big Blind [ME] : Card dealt to a spot [4s 5s]
+UTG : Card dealt to a spot [Tc Kd]
+UTG : Raises $0.22 to $0.22
+UTG+1 : Folds
+UTG+2 : Folds
+Dealer : Calls $0.22
+Small Blind : Folds
+Big Blind [ME] : Calls $0.12
+*** FLOP *** [8h Kh Jc]
+Big Blind [ME] : Checks
+UTG : Checks
+Dealer : Checks
+*** TURN *** [8h Kh Jc] [9d]
+Big Blind [ME] : Checks
+UTG : Checks
+Dealer : Checks
+*** RIVER *** [8h Kh Jc 9d] [7d]
+Big Blind [ME] : Checks
+UTG : Bets $0.51
+Dealer : Raises $1.02 to $1.02
+Big Blind [ME] : Folds
+UTG : Calls $0.51
+Dealer : Showdown [Jc Ts 9d 8h 7d] (Straight)
+UTG : Showdown [Jc Tc 9d 8h 7d] (Straight)
+Dealer : Hand result $1.31
+UTG : Hand result $1.31
+*** SUMMARY ***
+Total Pot($2.75)
+Board [8h Kh Jc 9d 7d]
+Seat+1: UTG+1 Folded before the FLOP
+Seat+2: UTG+2 Folded before the FLOP
+Seat+3: Dealer $1.31  with Straight [3s Ts-Jc Ts 9d 8h 7d]
+Seat+4: Small Blind Folded before the FLOP
+Seat+5: Big Blind Folded on the RIVER
+Seat+6: UTG $1.31  with Straight [Tc Kd-Jc Tc 9d 8h 7d]
+
+
+Ignition Hand #4931559343 TBL#38185564 HOLDEM No Limit - 2026-11-15 18:59:34
+Seat 1: UTG ($10.78 in chips)
+Seat 2: UTG+1 ($10.38 in chips)
+Seat 3: UTG+2 ($3.30 in chips)
+Seat 4: Dealer ($12.75 in chips)
+Seat 5: Small Blind [ME] ($11.48 in chips)
+Seat 6: Big Blind ($25.36 in chips)
+Dealer : Set dealer [4]
+Small Blind [ME] : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+UTG : Card dealt to a spot [6h Qh]
+UTG+1 : Card dealt to a spot [Qs Th]
+UTG+2 : Card dealt to a spot [7h 4c]
+Dealer : Card dealt to a spot [As 4h]
+Small Blind [ME] : Card dealt to a spot [5h 3s]
+Big Blind : Card dealt to a spot [6c 9h]
+UTG : Folds
+UTG+1 : Folds
+UTG+2 : Calls $0.10
+Dealer : Folds
+Small Blind [ME] : Folds
+Big Blind : Checks
+*** FLOP *** [8h 3c 7s]
+Big Blind : Checks
+UTG+2 : Bets $0.10
+Big Blind : Calls $0.10
+*** TURN *** [8h 3c 7s] [8s]
+Big Blind : Checks
+UTG+2 : Bets $0.22
+Big Blind : Calls $0.22
+*** RIVER *** [8h 3c 7s 8s] [Td]
+Big Blind : Bets $1.19
+UTG+2 : Calls $1.19
+Big Blind : Showdown [Td 9h 8s 7s 6c] (Straight)
+UTG+2 : Mucks [7h 4c] (Two pair)
+Big Blind : Hand result $3.11
+*** SUMMARY ***
+Total Pot($3.27)
+Board [8h 3c 7s 8s Td]
+Seat+1: UTG Folded before the FLOP
+Seat+2: UTG+1 Folded before the FLOP
+Seat+3: UTG+2  [Mucked] [7h 4c]
+Seat+4: Dealer Folded before the FLOP
+Seat+5: Small Blind Folded before the FLOP
+Seat+6: Big Blind $3.11  with Straight [6c 9h-Td 9h 8s 7s 6c]
+
+
+Ignition Hand #4931559542 TBL#38185564 HOLDEM No Limit - 2026-11-15 19:00:38
+Seat 1: Big Blind ($10.78 in chips)
+Seat 2: UTG ($10.38 in chips)
+Seat 3: UTG+1 ($1.69 in chips)
+Seat 4: UTG+2 ($12.75 in chips)
+Seat 5: Dealer [ME] ($11.43 in chips)
+Seat 6: Small Blind ($26.86 in chips)
+Dealer [ME] : Set dealer [5]
+Small Blind : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+Big Blind : Card dealt to a spot [4s Kd]
+UTG : Card dealt to a spot [6d Ah]
+UTG+1 : Card dealt to a spot [4h Jd]
+UTG+2 : Card dealt to a spot [4c 3s]
+Dealer [ME] : Card dealt to a spot [7s Kc]
+Small Blind : Card dealt to a spot [Kh 5s]
+UTG : Folds
+UTG+1 : Calls $0.10
+UTG+2 : Folds
+Dealer [ME] : Calls $0.10
+Small Blind : Folds
+Big Blind : Checks
+*** FLOP *** [Tc 8h 9s]
+Big Blind : Checks
+UTG+1 : Bets $0.34
+Dealer [ME] : Calls $0.34
+Big Blind : Folds
+*** TURN *** [Tc 8h 9s] [8s]
+UTG+1 : Bets $0.49
+Dealer [ME] : Folds
+UTG+1 : Return uncalled portion of bet $0.49
+UTG+1 : Does not show [4h Jd] (One pair)
+UTG+1 : Hand result $0.98
+*** SUMMARY ***
+Total Pot($1.03)
+Board [Tc 8h 9s 8s ]
+Seat+1: Big Blind Folded on the FLOP
+Seat+2: UTG Folded before the FLOP
+Seat+3: UTG+1 $0.98 [Does not show]
+Seat+4: UTG+2 Folded before the FLOP
+Seat+5: Dealer Folded on the TURN
+Seat+6: Small Blind Folded before the FLOP
+
+
+Ignition Hand #4931559755 TBL#38185564 HOLDEM No Limit - 2026-11-15 19:01:49
+Seat 1: Small Blind ($10.68 in chips)
+Seat 2: Big Blind ($10.38 in chips)
+Seat 3: UTG ($2.23 in chips)
+Seat 4: UTG+1 ($12.75 in chips)
+Seat 5: UTG+2 [ME] ($10.99 in chips)
+Seat 6: Dealer ($26.81 in chips)
+Dealer : Set dealer [6]
+Small Blind : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+Small Blind : Card dealt to a spot [Ah Td]
+Big Blind : Card dealt to a spot [8h Ts]
+UTG : Card dealt to a spot [7s 8s]
+UTG+1 : Card dealt to a spot [9h 6h]
+UTG+2 [ME] : Card dealt to a spot [2s 3c]
+Dealer : Card dealt to a spot [Kh 2h]
+UTG : Raises $0.20 to $0.20
+UTG+1 : Folds
+UTG+2 [ME] : Folds
+Dealer : Folds
+Small Blind : Folds (timeout)
+Small Blind : Seat sit out
+Small Blind : Seat re-join
+Big Blind : Calls $0.10
+*** FLOP *** [8c 3d 5c]
+Big Blind : Checks
+UTG : Bets $0.43
+Big Blind : Raises $1.08 to $1.08
+UTG : All-in(raise) $1.60 to $2.03
+Big Blind : Calls $0.95
+*** TURN *** [8c 3d 5c] [3h]
+*** RIVER *** [8c 3d 5c 3h] [Qc]
+Big Blind : Showdown [8h 8c 3h 3d Qc] (Two pair)
+UTG : Showdown [8s 8c 3h 3d Qc] (Two pair)
+Big Blind : Hand result $2.15
+UTG : Hand result $2.14
+*** SUMMARY ***
+Total Pot($4.51)
+Board [8c 3d 5c 3h Qc]
+Seat+1: Small Blind Folded before the FLOP
+Seat+2: Big Blind $2.15  with Two pair [8h Ts-8h 8c 3h 3d Qc]
+Seat+3: UTG $2.14  with Two pair [7s 8s-8s 8c 3h 3d Qc]
+Seat+4: UTG+1 Folded before the FLOP
+Seat+5: UTG+2 Folded before the FLOP
+Seat+6: Dealer Folded before the FLOP
+
+
+Ignition Hand #4931559967 TBL#38185564 HOLDEM No Limit - 2026-11-15 19:02:59
+Seat 1: Dealer ($10.63 in chips)
+Seat 2: Small Blind ($10.30 in chips)
+Seat 3: Big Blind ($2.14 in chips)
+Seat 4: UTG ($12.75 in chips)
+Seat 5: UTG+1 [ME] ($10.99 in chips)
+Seat 6: UTG+2 ($26.81 in chips)
+Dealer : Set dealer [1]
+Small Blind : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+Dealer : Card dealt to a spot [Jd Qc]
+Small Blind : Card dealt to a spot [5h 2c]
+Big Blind : Card dealt to a spot [As 6h]
+UTG : Card dealt to a spot [4c 3d]
+UTG+1 [ME] : Card dealt to a spot [Kc 2d]
+UTG+2 : Card dealt to a spot [3h 6s]
+UTG : Folds
+UTG+1 [ME] : Folds
+UTG+2 : Folds
+Dealer : Raises $0.25 to $0.25
+Small Blind : Folds
+Big Blind : Raises $0.30 to $0.40
+Dealer : Calls $0.15
+*** FLOP *** [9s Js Td]
+Big Blind : Bets $0.41
+Dealer : Raises $1.63 to $1.63
+Big Blind : All-in(raise) $1.33 to $1.74
+Dealer : Calls $0.11
+*** TURN *** [9s Js Td] [8s]
+*** RIVER *** [9s Js Td 8s] [8h]
+Dealer : Showdown [Qc Js Td 9s 8s] (Straight)
+Big Blind : Showdown [8s 8h As Js Td] (One pair)
+Dealer : Hand result $4.12
+Big Blind : Seat sit out
+*** SUMMARY ***
+Total Pot($4.33)
+Board [9s Js Td 8s 8h]
+Seat+1: Dealer $4.12  with Straight [Jd Qc-Qc Js Td 9s 8s]
+Seat+2: Small Blind Folded before the FLOP
+Seat+3: Big Blind  lost with One pair [As 6h-8s 8h As Js Td]
+Seat+4: UTG Folded before the FLOP
+Seat+5: UTG+1 Folded before the FLOP
+Seat+6: UTG+2 Folded before the FLOP
+
+
+Ignition Hand #4931560149 TBL#38185564 HOLDEM No Limit - 2026-11-15 19:03:59
+Seat 1: UTG+2 ($12.61 in chips)
+Seat 2: Dealer ($10.25 in chips)
+Seat 4: Big Blind ($12.75 in chips)
+Seat 5: UTG [ME] ($10.99 in chips)
+Seat 6: UTG+1 ($26.81 in chips)
+Dealer : Set dealer [2]
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+UTG+2 : Card dealt to a spot [4c 8d]
+Dealer : Card dealt to a spot [7s 8h]
+Big Blind : Card dealt to a spot [Tc Js]
+UTG [ME] : Card dealt to a spot [4d 8c]
+UTG+1 : Card dealt to a spot [Ks 5d]
+UTG [ME] : Folds
+UTG+1 : Folds
+UTG+2 : Folds
+Table deposit $3
+Seat re-join
+UTG+2 : Seat stand
+UTG+2 : Table leave user
+Dealer : Raises $0.30 to $0.30
+Big Blind : Calls $0.20
+*** FLOP *** [2d Jd 6d]
+Table enter user
+Seat sit down
+Table deposit $10
+Big Blind : Checks
+Dealer : Checks
+*** TURN *** [2d Jd 6d] [Ac]
+Big Blind : Checks
+Dealer : Checks
+*** RIVER *** [2d Jd 6d Ac] [4s]
+Big Blind : Checks
+Dealer : Bets $0.38
+Big Blind : Calls $0.38
+Dealer : Showdown [Ac Jd 8h 7s 6d] (High Card)
+Big Blind : Showdown [Js Jd Ac Tc 6d] (One pair)
+Big Blind : Hand result $1.30
+*** SUMMARY ***
+Total Pot($1.36)
+Board [2d Jd 6d Ac 4s]
+Seat+1: UTG+2 Folded before the FLOP
+Seat+2: Dealer  lost with High Card [7s 8h]
+Seat+4: Big Blind $1.30  with One pair [Tc Js-Js Jd Ac Tc 6d]
+Seat+5: UTG Folded before the FLOP
+Seat+6: UTG+1 Folded before the FLOP
+
+
+Ignition Hand #4931560331 TBL#38185564 HOLDEM No Limit - 2026-11-15 19:04:58
+Seat 1: UTG+1 ($10 in chips)
+Seat 2: UTG+2 ($9.57 in chips)
+Seat 4: Small Blind ($13.37 in chips)
+Seat 5: Big Blind [ME] ($10.99 in chips)
+Seat 6: UTG ($26.81 in chips)
+Set dealer [%SeatNo%]
+Small Blind : Small Blind $0.05
+Big Blind [ME] : Big blind $0.10
+UTG+1 : Posts chip $0.10
+*** HOLE CARDS ***
+UTG+1 : Card dealt to a spot [5h Th]
+UTG+2 : Card dealt to a spot [Ac Kc]
+Small Blind : Card dealt to a spot [5d Qs]
+Big Blind [ME] : Card dealt to a spot [8c Jd]
+UTG : Card dealt to a spot [5c 2h]
+UTG : Folds
+UTG+1 : Checks
+UTG+2 : Raises $0.45 to $0.45
+Small Blind : Folds
+Big Blind [ME] : Folds
+UTG+1 : Folds
+UTG+2 : Return uncalled portion of bet $0.35
+UTG+2 : Does not show [Ac Kc] (High Card)
+UTG+2 : Hand result $0.35
+*** SUMMARY ***
+Total Pot($0.35)
+Seat+1: UTG+1 Folded before the FLOP
+Seat+2: UTG+2 $0.35 [Does not show]
+Seat+4: Small Blind Folded before the FLOP
+Seat+5: Big Blind Folded before the FLOP
+Seat+6: UTG Folded before the FLOP
+
+
+Ignition Hand #4931560411 TBL#38185564 HOLDEM No Limit - 2026-11-15 19:05:21
+Seat 1: UTG ($9.90 in chips)
+Seat 2: UTG+1 ($9.82 in chips)
+Seat 3: UTG+2 ($3 in chips)
+Seat 4: Dealer ($13.32 in chips)
+Seat 5: Small Blind [ME] ($10.89 in chips)
+Seat 6: Big Blind ($26.81 in chips)
+Dealer : Set dealer [4]
+Small Blind [ME] : Small Blind $0.05
+Big Blind : Big blind $0.10
+UTG+2 : Posts chip $0.05
+*** HOLE CARDS ***
+UTG : Card dealt to a spot [9d 5h]
+UTG+1 : Card dealt to a spot [8h 6d]
+UTG+2 : Card dealt to a spot [4d Qs]
+Dealer : Card dealt to a spot [Ks 8d]
+Small Blind [ME] : Card dealt to a spot [4s Jc]
+Big Blind : Card dealt to a spot [Ac 8s]
+UTG : Folds
+UTG+1 : Folds
+UTG+2 : Calls $0.05
+Dealer : Folds
+Small Blind [ME] : Folds
+Big Blind : Checks
+*** FLOP *** [9c Kh Js]
+Big Blind : Checks
+UTG+2 : Checks
+*** TURN *** [9c Kh Js] [3s]
+Big Blind : Checks
+UTG+2 : Checks
+*** RIVER *** [9c Kh Js 3s] [6h]
+Big Blind : Checks (timeout)
+UTG+2 : Checks
+Big Blind : Showdown [Ac Kh Js 9c 8s] (High Card)
+UTG+2 : Showdown [Kh Qs Js 9c 6h] (High Card)
+Big Blind : Hand result $0.24
+*** SUMMARY ***
+Total Pot($0.25)
+Board [9c Kh Js 3s 6h]
+Seat+1: UTG Folded before the FLOP
+Seat+2: UTG+1 Folded before the FLOP
+Seat+3: UTG+2  lost with High Card [4d Qs-Kh Qs Js 9c 6h]
+Seat+4: Dealer Folded before the FLOP
+Seat+5: Small Blind Folded before the FLOP
+Seat+6: Big Blind $0.24  with High Card [Ac 8s]
+
+
+Ignition Hand #4931560563 TBL#38185564 HOLDEM No Limit - 2026-11-15 19:06:12
+Seat 1: Big Blind ($9.90 in chips)
+Seat 2: UTG ($9.82 in chips)
+Seat 3: UTG+1 ($2.90 in chips)
+Seat 4: UTG+2 ($13.32 in chips)
+Seat 5: Dealer [ME] ($10.84 in chips)
+Seat 6: Small Blind ($26.95 in chips)
+Dealer [ME] : Set dealer [5]
+Small Blind : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+Big Blind : Card dealt to a spot [4h 3d]
+UTG : Card dealt to a spot [3h 6h]
+UTG+1 : Card dealt to a spot [Kh 6d]
+UTG+2 : Card dealt to a spot [Qs 4s]
+Dealer [ME] : Card dealt to a spot [Ad Jh]
+Small Blind : Card dealt to a spot [2s Kc]
+UTG : Folds
+UTG+1 : Raises $0.20 to $0.20
+UTG+2 : Folds
+Dealer [ME] : Calls $0.20
+Small Blind : Folds
+Big Blind : Calls $0.10
+*** FLOP *** [2d 8h Th]
+Big Blind : Checks
+UTG+1 : Checks
+Dealer [ME] : Bets $0.40
+Big Blind : Folds
+UTG+1 : Folds
+Dealer [ME] : Return uncalled portion of bet $0.40
+Dealer [ME] : Does not show [Ad Jh] (High Card)
+Dealer [ME] : Hand result $0.62
+*** SUMMARY ***
+Total Pot($0.65)
+Board [2d 8h Th  ]
+Seat+1: Big Blind Folded on the FLOP
+Seat+2: UTG Folded before the FLOP
+Seat+3: UTG+1 Folded on the FLOP
+Seat+4: UTG+2 Folded before the FLOP
+Seat+5: Dealer $0.62 [Does not show]
+Seat+6: Small Blind Folded before the FLOP
+
+
+Ignition Hand #4931560728 TBL#38185564 HOLDEM No Limit - 2026-11-15 19:07:03
+Seat 1: Small Blind ($9.70 in chips)
+Seat 2: Big Blind ($9.82 in chips)
+Seat 3: UTG ($2.70 in chips)
+Seat 4: UTG+1 ($13.32 in chips)
+Seat 5: UTG+2 [ME] ($11.26 in chips)
+Seat 6: Dealer ($26.90 in chips)
+Dealer : Set dealer [6]
+Small Blind : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+Small Blind : Card dealt to a spot [Qs Qd]
+Big Blind : Card dealt to a spot [6c Tc]
+UTG : Card dealt to a spot [2c 6d]
+UTG+1 : Card dealt to a spot [Kh Kd]
+UTG+2 [ME] : Card dealt to a spot [7s 7c]
+Dealer : Card dealt to a spot [5h 4h]
+UTG : Folds
+UTG+1 : Raises $0.22 to $0.22
+UTG+2 [ME] : Calls $0.22
+Dealer : Folds
+Small Blind : Raises $0.93 to $0.98
+Big Blind : Folds
+UTG+1 : Raises $1.98 to $2.20
+UTG+2 [ME] : Folds
+Small Blind : Calls $1.22
+*** FLOP *** [3d 2d 4d]
+Small Blind : Bets $2.25
+UTG+1 : All-in(raise) $11.12 to $11.12
+Small Blind : All-in $5.25
+UTG+1 : Return uncalled portion of bet $3.62
+*** TURN *** [3d 2d 4d] [5s]
+*** RIVER *** [3d 2d 4d 5s] [9d]
+Small Blind : Showdown [Qd 9d 4d 3d 2d] (Flush)
+UTG+1 : Showdown [Kd 9d 4d 3d 2d] (Flush)
+UTG+1 : Hand result $18.74
+Small Blind : Seat sit out
+*** SUMMARY ***
+Total Pot($19.72)
+Board [3d 2d 4d 5s 9d]
+Seat+1: Small Blind  lost with Flush [Qs Qd-Qd 9d 4d 3d 2d]
+Seat+2: Big Blind Folded before the FLOP
+Seat+3: UTG Folded before the FLOP
+Seat+4: UTG+1 $18.74  with Flush [Kh Kd-Kd 9d 4d 3d 2d]
+Seat+5: UTG+2 Folded before the FLOP
+Seat+6: Dealer Folded before the FLOP
+
+
+Ignition Hand #4931560975 TBL#38185564 HOLDEM No Limit - 2026-11-15 19:08:22
+Seat 2: Small Blind ($9.72 in chips)
+Seat 3: Big Blind ($2.70 in chips)
+Seat 4: UTG ($22.36 in chips)
+Seat 5: UTG+1 [ME] ($11.04 in chips)
+Seat 6: UTG+2 ($26.90 in chips)
+Set dealer [%SeatNo%]
+Small Blind : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+Small Blind : Card dealt to a spot [5d 4d]
+Big Blind : Card dealt to a spot [Ts Qh]
+UTG : Card dealt to a spot [Th Ac]
+UTG+1 [ME] : Card dealt to a spot [Kh Jd]
+UTG+2 : Card dealt to a spot [8s Qs]
+UTG : Raises $0.22 to $0.22
+UTG+1 [ME] : Folds
+Seat stand
+Table leave user
+UTG+2 : Folds
+Small Blind : Folds
+Big Blind : Raises $0.24 to $0.34
+UTG : Calls $0.12
+*** FLOP *** [3h 9h 4h]
+Table enter user
+Seat sit down
+Table deposit $10
+Big Blind : Bets $0.35
+UTG : Calls $0.35
+*** TURN *** [3h 9h 4h] [9s]
+Big Blind : Bets $1.36
+UTG : Folds
+Big Blind : Return uncalled portion of bet $1.36
+Big Blind : Showdown [9s 9h Qh Ts 4h] (One pair)
+Big Blind : Hand result $1.36
+*** SUMMARY ***
+Total Pot($1.43)
+Board [3h 9h 4h 9s ]
+Seat+2: Small Blind Folded before the FLOP
+Seat+3: Big Blind $1.36  with One pair [Ts Qh-9s 9h Qh Ts 4h]
+Seat+4: UTG Folded on the TURN
+Seat+5: UTG+1 Folded before the FLOP
+Seat+6: UTG+2 Folded before the FLOP
+
+
+Ignition Hand #4931561143 TBL#38185564 HOLDEM No Limit - 2026-11-15 19:09:16
+Seat 1: UTG+2 ($10 in chips)
+Seat 2: Dealer ($9.67 in chips)
+Seat 3: Small Blind ($3.37 in chips)
+Seat 4: Big Blind ($21.67 in chips)
+Seat 5: UTG [ME] ($11.04 in chips)
+Seat 6: UTG+1 ($26.90 in chips)
+Dealer : Set dealer [2]
+Small Blind : Small Blind $0.05
+Big Blind : Big blind $0.10
+UTG+2 : Posts chip $0.10
+*** HOLE CARDS ***
+UTG+2 : Card dealt to a spot [6c Ts]
+Dealer : Card dealt to a spot [8h 4s]
+Small Blind : Card dealt to a spot [9d Jc]
+Big Blind : Card dealt to a spot [2d Ah]
+UTG [ME] : Card dealt to a spot [Qs 3c]
+UTG+1 : Card dealt to a spot [Td 8c]
+UTG [ME] : Folds
+UTG+1 : Folds
+UTG+2 : Checks
+Dealer : Folds
+Small Blind : Raises $0.15 to $0.20
+Big Blind : Folds
+UTG+2 : Folds
+Small Blind : Return uncalled portion of bet $0.10
+Small Blind : Does not show [9d Jc] (High Card)
+Small Blind : Hand result $0.30
+*** SUMMARY ***
+Total Pot($0.30)
+Seat+1: UTG+2 Folded before the FLOP
+Seat+2: Dealer Folded before the FLOP
+Seat+3: Small Blind $0.30 [Does not show]
+Seat+4: Big Blind Folded before the FLOP
+Seat+5: UTG Folded before the FLOP
+Seat+6: UTG+1 Folded before the FLOP
+
+
+Ignition Hand #4931561221 TBL#38185564 HOLDEM No Limit - 2026-11-15 19:09:43
+Seat 1: UTG+1 ($9.90 in chips)
+Seat 2: UTG+2 ($9.67 in chips)
+Seat 3: Dealer ($3.57 in chips)
+Seat 4: Small Blind ($21.57 in chips)
+Seat 5: Big Blind [ME] ($11.04 in chips)
+Seat 6: UTG ($26.90 in chips)
+Dealer : Set dealer [3]
+Small Blind : Small Blind $0.05
+Big Blind [ME] : Big blind $0.10
+*** HOLE CARDS ***
+UTG+1 : Card dealt to a spot [Kh Td]
+UTG+2 : Card dealt to a spot [9s Kc]
+Dealer : Card dealt to a spot [6h Th]
+Small Blind : Card dealt to a spot [Tc Jd]
+Big Blind [ME] : Card dealt to a spot [3c 4h]
+UTG : Card dealt to a spot [Jh Ah]
+UTG : Raises $0.22 to $0.22
+UTG+1 : Folds
+UTG+2 : Folds
+Dealer : Calls $0.22
+Small Blind : Folds
+Big Blind [ME] : Folds
+*** FLOP *** [Ad Jc Ks]
+UTG : Checks
+Dealer : Checks
+*** TURN *** [Ad Jc Ks] [5h]
+UTG : Bets $0.43
+Dealer : Folds
+UTG : Return uncalled portion of bet $0.43
+UTG : Does not show [Jh Ah] (Two pair)
+UTG : Hand result $0.57
+UTG : Seat sit out
+*** SUMMARY ***
+Total Pot($0.59)
+Board [Ad Jc Ks 5h ]
+Seat+1: UTG+1 Folded before the FLOP
+Seat+2: UTG+2 Folded before the FLOP
+Seat+3: Dealer Folded on the TURN
+Seat+4: Small Blind Folded before the FLOP
+Seat+5: Big Blind Folded before the FLOP
+Seat+6: UTG $0.57 [Does not show]
+
+
+Ignition Hand #4931561347 TBL#38185564 HOLDEM No Limit - 2026-11-15 19:10:19
+Seat 1: Big Blind ($9.90 in chips)
+Seat 2: UTG ($9.67 in chips)
+Seat 3: UTG+1 ($3.35 in chips)
+Seat 4: Dealer ($21.52 in chips)
+Seat 5: Small Blind [ME] ($10.94 in chips)
+Dealer : Set dealer [4]
+Small Blind [ME] : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+Big Blind : Card dealt to a spot [6h 8c]
+UTG : Card dealt to a spot [7s Kd]
+UTG+1 : Card dealt to a spot [7d 3s]
+Dealer : Card dealt to a spot [8s 2h]
+Small Blind [ME] : Card dealt to a spot [9d 9c]
+UTG : Folds
+Seat re-join
+UTG+1 : Folds (timeout)
+UTG+1 : Seat sit out
+Dealer : Folds
+UTG+1 : Seat re-join
+Small Blind [ME] : Raises $0.30 to $0.35
+Big Blind : Folds
+Small Blind [ME] : Return uncalled portion of bet $0.25
+Small Blind [ME] : Does not show [9d 9c] (High Card)
+Small Blind [ME] : Hand result $0.20
+*** SUMMARY ***
+Total Pot($0.20)
+Seat+1: Big Blind Folded before the FLOP
+Seat+2: UTG Folded before the FLOP
+Seat+3: UTG+1 Folded before the FLOP
+Seat+4: Dealer Folded before the FLOP
+Seat+5: Small Blind $0.20 [Does not show]
+
+
+Ignition Hand #4931561445 TBL#38185564 HOLDEM No Limit - 2026-11-15 19:10:49
+Seat 1: Small Blind ($9.80 in chips)
+Seat 2: Big Blind ($9.67 in chips)
+Seat 4: UTG ($21.52 in chips)
+Seat 5: Dealer [ME] ($11.04 in chips)
+Dealer [ME] : Set dealer [5]
+Small Blind : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+Small Blind : Card dealt to a spot [6h 3d]
+Big Blind : Card dealt to a spot [5d 4s]
+UTG : Card dealt to a spot [Jd 8s]
+Dealer [ME] : Card dealt to a spot [3h Ac]
+UTG : Folds
+Dealer [ME] : Raises $0.28 to $0.28
+Small Blind : Folds
+Big Blind : Folds
+Dealer [ME] : Return uncalled portion of bet $0.18
+Dealer [ME] : Does not show [3h Ac] (High Card)
+Dealer [ME] : Hand result $0.25
+*** SUMMARY ***
+Total Pot($0.25)
+Seat+1: Small Blind Folded before the FLOP
+Seat+2: Big Blind Folded before the FLOP
+Seat+4: UTG Folded before the FLOP
+Seat+5: Dealer $0.25 [Does not show]
+
+
+Ignition Hand #4931561536 TBL#38185564 HOLDEM No Limit - 2026-11-15 19:11:12
+Seat 1: Dealer ($9.75 in chips)
+Seat 2: Small Blind ($9.57 in chips)
+Seat 3: Big Blind ($3.35 in chips)
+Seat 4: UTG ($21.52 in chips)
+Seat 5: UTG+1 [ME] ($11.19 in chips)
+Dealer : Set dealer [1]
+Small Blind : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+Dealer : Card dealt to a spot [5h Td]
+Small Blind : Card dealt to a spot [5s 2h]
+Big Blind : Card dealt to a spot [9h 8h]
+UTG : Card dealt to a spot [3c 3s]
+UTG+1 [ME] : Card dealt to a spot [Qh Th]
+UTG : Raises $0.22 to $0.22
+UTG+1 [ME] : Raises $0.65 to $0.65
+Dealer : Folds
+Small Blind : Folds
+Big Blind : Calls $0.55
+UTG : Calls $0.43
+*** FLOP *** [8s Jc Ac]
+Big Blind : Checks
+UTG : Checks
+UTG+1 [ME] : Checks
+*** TURN *** [8s Jc Ac] [7h]
+Big Blind : Checks
+UTG : Checks
+UTG+1 [ME] : Bets $1
+Big Blind : Calls $1
+UTG : Folds
+*** RIVER *** [8s Jc Ac 7h] [3h]
+Big Blind : All-in $1.70
+UTG+1 [ME] : Folds
+Big Blind : Return uncalled portion of bet $1.70
+Big Blind : Showdown [8s 8h Ac Jc 9h] (One pair)
+Big Blind : Hand result $3.80
+*** SUMMARY ***
+Total Pot($4)
+Board [8s Jc Ac 7h 3h]
+Seat+1: Dealer Folded before the FLOP
+Seat+2: Small Blind Folded before the FLOP
+Seat+3: Big Blind $3.80  with One pair [9h 8h-8s 8h Ac Jc 9h]
+Seat+4: UTG Folded on the TURN
+Seat+5: UTG+1 Folded on the RIVER
+
+
+Ignition Hand #4931561871 TBL#38185564 HOLDEM No Limit - 2026-11-15 19:12:58
+Seat 1: UTG+1 ($9.75 in chips)
+Seat 2: Dealer ($9.52 in chips)
+Seat 3: Small Blind ($5.50 in chips)
+Seat 4: Big Blind ($20.87 in chips)
+Seat 5: UTG [ME] ($9.54 in chips)
+Dealer : Set dealer [2]
+Small Blind : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+UTG+1 : Card dealt to a spot [9h 6s]
+Dealer : Card dealt to a spot [Jh 7s]
+Small Blind : Card dealt to a spot [2h 9s]
+Big Blind : Card dealt to a spot [Ah Qc]
+UTG [ME] : Card dealt to a spot [Ac 4c]
+UTG [ME] : Raises $0.28 to $0.28
+UTG+1 : Folds
+Dealer : Folds
+Small Blind : Calls $0.23
+Big Blind : Raises $1.30 to $1.40
+UTG [ME] : Folds
+Small Blind : Folds
+Big Blind : Return uncalled portion of bet $1.12
+Big Blind : Does not show [Ah Qc] (High Card)
+Big Blind : Hand result $0.84
+*** SUMMARY ***
+Total Pot($0.84)
+Seat+1: UTG+1 Folded before the FLOP
+Seat+2: Dealer Folded before the FLOP
+Seat+3: Small Blind Folded before the FLOP
+Seat+4: Big Blind $0.84 [Does not show]
+Seat+5: UTG Folded before the FLOP
+
+
+Ignition Hand #4931562044 TBL#38185564 HOLDEM No Limit - 2026-11-15 19:13:54
+Seat 1: UTG ($9.75 in chips)
+Seat 2: UTG+1 ($9.52 in chips)
+Seat 3: Dealer ($5.22 in chips)
+Seat 4: Small Blind ($21.43 in chips)
+Seat 5: Big Blind [ME] ($9.26 in chips)
+Dealer : Set dealer [3]
+Small Blind : Small Blind $0.05
+Big Blind [ME] : Big blind $0.10
+*** HOLE CARDS ***
+UTG : Card dealt to a spot [8c 9c]
+UTG+1 : Card dealt to a spot [3c Td]
+Dealer : Card dealt to a spot [4d 9h]
+Small Blind : Card dealt to a spot [Kh Ks]
+Big Blind [ME] : Card dealt to a spot [3d 5c]
+UTG : Raises $0.30 to $0.30
+UTG+1 : Folds
+Dealer : Folds (timeout)
+Dealer : Seat sit out
+Small Blind : Raises $1.05 to $1.10
+Big Blind [ME] : Folds
+UTG : Folds
+Small Blind : Return uncalled portion of bet $0.80
+Small Blind : Does not show [Kh Ks] (High Card)
+Small Blind : Hand result $0.70
+*** SUMMARY ***
+Total Pot($0.70)
+Seat+1: UTG Folded before the FLOP
+Seat+2: UTG+1 Folded before the FLOP
+Seat+3: Dealer Folded before the FLOP
+Seat+4: Small Blind $0.70 [Does not show]
+Seat+5: Big Blind Folded before the FLOP
+
+
+Ignition Hand #4931562139 TBL#38185564 HOLDEM No Limit - 2026-11-15 19:14:28
+Seat 1: UTG ($9.45 in chips)
+Seat 2: UTG+1 ($9.52 in chips)
+Seat 4: Dealer ($21.83 in chips)
+Seat 5: Small Blind [ME] ($9.16 in chips)
+Seat 6: Big Blind ($27.25 in chips)
+Dealer : Set dealer [4]
+Small Blind [ME] : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+UTG : Card dealt to a spot [Th 8s]
+UTG+1 : Card dealt to a spot [3d 6c]
+Dealer : Card dealt to a spot [8c 7c]
+Small Blind [ME] : Card dealt to a spot [3h 2s]
+Big Blind : Card dealt to a spot [6h 9s]
+UTG : Folds
+UTG+1 : Folds
+Dealer : Raises $0.25 to $0.25
+Small Blind [ME] : Folds
+Seat re-join
+Big Blind : Folds
+Dealer : Return uncalled portion of bet $0.15
+Dealer : Does not show [8c 7c] (High Card)
+Dealer : Hand result $0.25
+*** SUMMARY ***
+Total Pot($0.25)
+Seat+1: UTG Folded before the FLOP
+Seat+2: UTG+1 Folded before the FLOP
+Seat+4: Dealer $0.25 [Does not show]
+Seat+5: Small Blind Folded before the FLOP
+Seat+6: Big Blind Folded before the FLOP
+
+
+Ignition Hand #4931562229 TBL#38185564 HOLDEM No Limit - 2026-11-15 19:14:55
+Seat 1: Big Blind ($9.45 in chips)
+Seat 2: UTG ($9.52 in chips)
+Seat 4: UTG+1 ($21.98 in chips)
+Seat 5: Dealer [ME] ($9.11 in chips)
+Seat 6: Small Blind ($27.15 in chips)
+Dealer [ME] : Set dealer [5]
+Small Blind : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+Big Blind : Card dealt to a spot [8d Jd]
+UTG : Card dealt to a spot [5c 6c]
+UTG+1 : Card dealt to a spot [2c 2h]
+Dealer [ME] : Card dealt to a spot [4c 7s]
+Small Blind : Card dealt to a spot [8s Qs]
+UTG : Folds
+UTG+1 : Raises $0.24 to $0.24
+Dealer [ME] : Folds
+Small Blind : Folds
+Big Blind : Calls $0.14
+*** FLOP *** [Js Kh Tc]
+Big Blind : Checks
+UTG+1 : Bets $0.15
+Big Blind : Calls $0.15
+*** TURN *** [Js Kh Tc] [5s]
+Big Blind : Checks
+UTG+1 : Checks
+*** RIVER *** [Js Kh Tc 5s] [6h]
+Big Blind : Bets $0.59
+UTG+1 : Folds
+Big Blind : Return uncalled portion of bet $0.59
+Big Blind : Does not show [8d Jd] (One pair)
+Big Blind : Hand result $0.79
+*** SUMMARY ***
+Total Pot($0.83)
+Board [Js Kh Tc 5s 6h]
+Seat+1: Big Blind $0.79 [Does not show]
+Seat+2: UTG Folded before the FLOP
+Seat+4: UTG+1 Folded on the RIVER
+Seat+5: Dealer Folded before the FLOP
+Seat+6: Small Blind Folded before the FLOP
+
+
+Ignition Hand #4931562428 TBL#38185564 HOLDEM No Limit - 2026-11-15 19:16:02
+Seat 1: Small Blind ($9.85 in chips)
+Seat 2: Big Blind ($9.52 in chips)
+Seat 4: UTG ($21.59 in chips)
+Seat 5: UTG+1 [ME] ($9.11 in chips)
+Seat 6: Dealer ($27.10 in chips)
+Dealer : Set dealer [6]
+Small Blind : Small Blind $0.05
+Big Blind : Big blind $0.10
+*** HOLE CARDS ***
+Small Blind : Card dealt to a spot [4c 4s]
+Big Blind : Card dealt to a spot [Qs Qc]
+UTG : Card dealt to a spot [5c Js]
+UTG+1 [ME] : Card dealt to a spot [3s 3h]
+Dealer : Card dealt to a spot [Ks 7c]
+UTG : Folds
+UTG+1 [ME] : Raises $0.28 to $0.28
+Dealer : Folds
+Small Blind : Calls $0.23
+Seat stand
+Table leave user
+Big Blind : Raises $1.02 to $1.12
+Table enter user
+Seat sit down
+Table deposit $10
+UTG+1 [ME] : Folds
+UTG+1 [ME] : Seat stand
+UTG+1 [ME] : Table leave user
+Small Blind : Calls $0.84
+*** FLOP *** [9c Tc 7d]
+Small Blind : Checks
+Table enter user
+Seat sit down
+Table deposit $4.05
+Big Blind : Bets $1.60
+Small Blind : Folds
+Big Blind : Return uncalled portion of bet $1.60
+Big Blind : Does not show [Qs Qc] (One pair)
+Big Blind : Hand result $2.40
+*** SUMMARY ***
+Total Pot($2.52)
+Board [9c Tc 7d  ]
+Seat+1: Small Blind Folded on the FLOP
+Seat+2: Big Blind $2.40 [Does not show]
+Seat+4: UTG Folded before the FLOP
+Seat+5: UTG+1 Folded before the FLOP
+Seat+6: Dealer Folded before the FLOP
