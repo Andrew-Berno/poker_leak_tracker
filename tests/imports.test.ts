@@ -20,8 +20,7 @@ const postImport = (body: string) =>
 
 const listHandCount = async (): Promise<number> => {
   const body: unknown = await (await app.request('/hands')).json();
-  if (!Array.isArray(body))
-    throw new Error('GET /hands did not return an array');
+  if (!Array.isArray(body)) throw new Error('GET /hands did not return an array');
   return body.length;
 };
 
@@ -84,7 +83,7 @@ it('reports a hand with a misspelled action as the one failure', async () => {
   const res = await postImport(broken);
 
   expect(await res.json()).toEqual({
-    total: 60,
+    total: 62,
     imported: 61,
     duplicates: 0,
     failed: [
