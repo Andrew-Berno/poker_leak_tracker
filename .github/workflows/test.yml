@@ -1,0 +1,35 @@
+name: Tests # the name shown in GitHub's Checks tab
+
+on: # WHEN to run
+  push:
+    branches: [main] # every push to main
+  pull_request: # every PR, whatever the branch
+
+jobs:
+  test: # one job, named "test"
+    runs-on: ubuntu-latest # a fresh Linux machine, thrown away after
+
+    services: # GitHub's version of docker compose up
+      postgres:
+        image: postgres:17
+        env: # same values as your docker-compose.yml
+          POSTGRES_USER: poker
+          POSTGRES_PASSWORD: poker
+          POSTGRES_DB: poker_leaks
+        ports:
+          - 5432:5432 # normal port, since nothing else is using it
+        options: >- # health check: wait until Postgres accepts connections
+          --health-cmd pg_isready
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+
+    env: # available to EVERY step below
+      DATABASE_URL: postgres://poker:poker@localhost:5432/poker_leaks
+
+    steps: # run in order; if one fails, the job stops and shows ❌
+      - uses: actions/checkout@v4 # git clone your repo
+      - uses: oven-sh/setup-bun@v2 # install Bun
+      - run: bun install --frozen-lockfile # install packages exactly as bun.lock says
+      - run: bunx drizzle-kit push # create the tables
+      - run: bun test # the actual point of all this
