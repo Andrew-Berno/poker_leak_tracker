@@ -73,6 +73,40 @@ it('imports the other hands when one hand is broken', async () => {
   expect(await listHandCount()).toBe(61);
 });
 
+it('reports a hand with a misspelled action as the one failure', async () => {
+  const broken = session.replace(
+    'Big Blind [ME] : Folds\nUTG : Calls $0.84',
+    'Big Blind [ME] : Flops\nUTG : Calls $0.84',
+  );
+  expect(broken).not.toBe(session);
+
+  const res = await postImport(broken);
+
+  expect(await res.json()).toEqual({
+    total: 62,
+    imported: 61,
+    duplicates: 0,
+    failed: [
+      {
+        handId: '4931553564',
+        error: 'Hand #4931553564: Unrecognized line: "Big Blind [ME] : Flops"',
+      },
+    ],
+  });
+});
+
+it('returns total 0 for an empty body', async () => {
+  const res = await postImport('');
+
+  expect(res.status).toBe(200);
+  expect(await res.json()).toEqual({
+    total: 0,
+    imported: 0,
+    duplicates: 0,
+    failed: [],
+  });
+});
+
 it('returns an empty result for a file with no hands', async () => {
   const res = await postImport('nothing to see here');
 
