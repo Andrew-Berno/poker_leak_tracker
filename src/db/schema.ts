@@ -7,12 +7,22 @@ import {
   unique,
   timestamp,
   boolean,
+  uuid,
+  jsonb,
 } from 'drizzle-orm/pg-core';
 import { ACTION_TYPES, POSITIONS, STREETS } from '../schemas/hand.schema';
+import {
+  IMPORT_JOB_STATUSES,
+  type ImportFailure,
+} from '../schemas/import.schema';
 
 export const positionEnum = pgEnum('position', POSITIONS);
 export const streetEnum = pgEnum('street', STREETS);
 export const actionTypeEnum = pgEnum('action_type', ACTION_TYPES);
+export const importJobStatusEnum = pgEnum(
+  'import_job_status',
+  IMPORT_JOB_STATUSES,
+);
 
 export const hands = pgTable('hands', {
   handId: text('hand_id').primaryKey(),
@@ -39,3 +49,16 @@ export const handActions = pgTable(
   },
   (table) => [unique('hand_sequence_unique').on(table.handId, table.sequence)],
 );
+
+// The counts and failures stay null until the job finishes.
+export const importJobs = pgTable('import_jobs', {
+  id: uuid('id').defaultRandom().primaryKey(),
+  status: importJobStatusEnum('status').notNull().default('queued'),
+  total: integer('total'),
+  imported: integer('imported'),
+  duplicates: integer('duplicates'),
+  failures: jsonb('failures').$type<ImportFailure[]>(),
+  error: text('error'),
+  createdAt: timestamp('created_at').defaultNow().notNull(),
+  finishedAt: timestamp('finished_at'),
+});
