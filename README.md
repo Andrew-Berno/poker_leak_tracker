@@ -1,16 +1,36 @@
+[![Tests](https://github.com/Andrew-Berno/poker_leak_tracker/actions/workflows/test.yml/badge.svg)](https://github.com/Andrew-Berno/poker_leak_tracker/actions/workflows/test.yml)
+
 # Poker Leak Tracker
 
-An API that ingests Ignition poker hand histories, finds leaks with SQL stats,
-and gives AI coaching on specific hands.
+An API that ingests Ignition poker hand histories, finds leaks with SQL stats, and gives AI coaching on specific hands. Status: ingestion is complete (a parser for Ignition's raw text format, idempotent imports, and per-hand error reporting). Stats and coaching are in progress; see the Roadmap.
 
 **Stack:** Bun · Hono · Zod · PostgreSQL + Drizzle · Vercel AI SDK
 
 ## Getting started
 
 ```sh
+docker compose up -d
 bun install
-bun run dev   # http://localhost:3000
+bunx drizzle-kit push
+bun run dev
+curl -X POST localhost:3000/imports -H "Content-Type: text/plain" --data-binary @fixtures/ignition/session-2026-11-15.txt
 ```
+
+Output:
+
+```
+{"total":62,"imported":62,"duplicates":0,"failed":[]}
+```
+
+## Design Decisions
+
+Money as integer cents: Binary floats can't represent most decimals exactly (0.1 + 0.2 !== 0.3), which breaks equality checks and leads to errors accumulating over thousands of hands. To remedy this, every amount is stored as whole cents (150 = $1.50), and the parser reads digits instead of calling parseFloat. Formatting as dollars is left to whatever displays the data.
+
+All-in as bet/call/raise + isAllIn: Going all-in isn't a different action -- it's a bet, call, or raise that happens to use the whole stack. Keeping the real action type (bet, call, or raise) means stats like raise frequency will count all-ins without special cases, and the isAllIn flag allows those spots to be queried. Ignition logs shoves as a bare "All-in", so the parser classified each one from a per-street chip count (e.g., a shove for more than the current bet is recorded as a raise).
+
+Idempotent imports: Re-importing a file, or retrying a crashed import never double-counts a hand -- Ignition's hand ID is the primary key, so repeats are skipped and reported as duplicates (201 vs 200 on POST /hands). Each hand and its actions are written in one transactions, so a hand is never partially stored.
+
+Per-hand error reporting: One malformed hand shouldn't lead to the rejection of hundreds of good ones. Each hand is parsed and validated on its own -- good hands are saved, and the response lists which hands failed and why, so the user can fix or ignore those if they wish. A database error is different since it isn't caused by the file's contents, so it stops the import with a 500. Hands saved before the error stay saved, and a retry skips them as duplicates.
 
 ## Roadmap
 
