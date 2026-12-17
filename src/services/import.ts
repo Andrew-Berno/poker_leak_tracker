@@ -1,15 +1,8 @@
 import { parseHand, splitHands } from '../parser/ignition';
 import type { Hand } from '../schemas/hand.schema';
+import type { ImportResult } from '../schemas/import.schema';
 import { addHand } from '../store/hands';
-
-export type ImportFailure = { handId: string | null; error: string };
-
-export type ImportResult = {
-  total: number;
-  imported: number;
-  duplicates: number;
-  failed: ImportFailure[];
-};
+import { markDone, markFailed, markRunning } from '../store/importJobs';
 
 // Read from the raw block so a failure can name its hand even when parseHand
 // throws before it gets that far.
@@ -49,11 +42,35 @@ export const importHands = async (raw: string): Promise<ImportResult> => {
     }
 
     // Not caught: a database error is not the hand's fault, so it stops the
-    // import and the route answers 500. Hands saved before it stay saved.
+    // import and runImportJob marks the job failed. Hands saved before it
+    // stay saved.
     const { created } = await addHand(parsed.hand);
     if (created) result.imported += 1;
     else result.duplicates += 1;
   }
 
   return result;
+};
+
+// Runs in the background: the route starts it with `void` and nobody awaits
+// it, so it must never throw. A rejected promise here would be unhandled.
+export const runImportJob = async (
+  jobId: string,
+  text: string,
+): Promise<void> => {
+  try {
+    await markRunning(jobId);
+    const result = await importHands(text);
+    await markDone(jobId, result);
+  } catch (error) {
+    try {
+      await markFailed(jobId, messageOf(error));
+    } catch (markError) {
+      // The job row may now stay "running"; logging is all that is left.
+      console.error(
+        `Import job ${jobId} failed and could not be marked failed`,
+        { error, markError },
+      );
+    }
+  }
 };
