@@ -1,5 +1,6 @@
 import { describe, it, expect } from 'bun:test';
 import { parseHand, parseMoney, splitHands } from '../src/parser/ignition';
+import { HandSchema } from '../src/schemas/hand.schema';
 
 const session = await Bun.file(
   `${import.meta.dir}/../fixtures/ignition/session-2026-11-15.txt`,
@@ -140,6 +141,9 @@ describe('parseHand', () => {
         { street: 'river', position: 'cutoff', type: 'bet', amountCents: 716, isAllIn: true },
         { street: 'river', position: 'button', type: 'fold' },
       ],
+      // Raised to $0.60, called up to $1.90, called $0.94 on the flop, folded.
+      heroStackCents: 1482,
+      heroNetCents: -284,
     });
   });
 
@@ -263,5 +267,106 @@ describe('parseHand', () => {
 
   it('throws on a block without a hand header', () => {
     expect(() => parseHand('not a hand')).toThrow('Missing "Ignition Hand #" header');
+  });
+});
+
+// Hero on the button raises, bets the flop, and the bet is not called.
+const UNCALLED_BET_HAND = [
+  'Ignition Hand #1 TBL#9 HOLDEM No Limit - 2026-11-15 18:26:12',
+  'Seat 1: Dealer [ME] ($10 in chips)',
+  'Seat 2: Small Blind ($10 in chips)',
+  'Seat 3: Big Blind ($10 in chips)',
+  'Small Blind : Small Blind $0.05',
+  'Big Blind : Big blind $0.10',
+  '*** HOLE CARDS ***',
+  'Dealer [ME] : Card dealt to a spot [As Kd]',
+  'Small Blind : Card dealt to a spot [7s 2d]',
+  'Big Blind : Card dealt to a spot [8c 3h]',
+  'Dealer [ME] : Raises $0.30 to $0.30',
+  'Small Blind : Folds',
+  'Big Blind : Calls $0.20',
+  '*** FLOP *** [Qh Jc 2s]',
+  'Big Blind : Checks',
+  'Dealer [ME] : Bets $0.40',
+  'Big Blind : Folds',
+  'Dealer [ME] : Return uncalled portion of bet $0.40',
+  'Dealer [ME] : Does not show [As Kd] (High Card)',
+  'Dealer [ME] : Hand result $0.65',
+  '*** SUMMARY ***',
+  'Total Pot($0.65)',
+  'Board [Qh Jc 2s]',
+].join('\n');
+
+describe('hero stack and net result', () => {
+  const parsed = splitHands(session).map(parseHand);
+
+  it('carries each stack plus net into the next hand\'s stack', () => {
+    for (const [i, hand] of parsed.slice(0, -1).entries()) {
+      const next = parsed[i + 1];
+      expect({
+        handId: hand.handId,
+        nextStack: hand.heroStackCents + hand.heroNetCents,
+      }).toEqual({ handId: hand.handId, nextStack: next?.heroStackCents ?? NaN });
+    }
+  });
+
+  it('nets -117 cents over the session', () => {
+    const total = parsed.reduce((sum, hand) => sum + hand.heroNetCents, 0);
+    expect(total).toBe(-117);
+  });
+
+  it('nets the small blind when the hero wins the blinds as big blind', () => {
+    const hand = parseHand(sessionHand('4931553318'));
+    expect(hand.heroStackCents).toBe(1000);
+    expect(hand.heroNetCents).toBe(5);
+  });
+
+  it('subtracts an uncalled bet that is returned to the hero', () => {
+    // In: $0.30 preflop + $0.40 flop - $0.40 returned = $0.30. Won $0.65.
+    expect(parseHand(UNCALLED_BET_HAND)).toMatchObject({
+      heroPosition: 'button',
+      heroStackCents: 1000,
+      heroNetCents: 35,
+    });
+  });
+
+  it('adds up every pot the hero wins', () => {
+    const block = UNCALLED_BET_HAND.replace(
+      'Dealer [ME] : Hand result $0.65',
+      'Dealer [ME] : Hand result $0.50\nDealer [ME] : Hand result-Side pot $0.15',
+    );
+    expect(parseHand(block).heroNetCents).toBe(35);
+  });
+
+  it('ignores other players\' results and returned bets', () => {
+    // UTG gets $0.12 back and wins $0.25; the hero only posted the small blind.
+    const hand = parseHand(sessionHand('4931553345'));
+    expect(hand.heroNetCents).toBe(-5);
+  });
+
+  it('still throws on an unknown hero line', () => {
+    const block = UNCALLED_BET_HAND.replace(
+      'Dealer [ME] : Hand result $0.65',
+      'Dealer [ME] : Hand winnings $0.65',
+    );
+    expect(() => parseHand(block)).toThrow('Unrecognized line');
+  });
+});
+
+describe('HandSchema net result', () => {
+  const hand = parseHand(UNCALLED_BET_HAND);
+
+  it('accepts losing the whole stack', () => {
+    expect(HandSchema.safeParse({ ...hand, heroNetCents: -1000 }).success).toBe(true);
+  });
+
+  it('rejects a loss bigger than the stack', () => {
+    const result = HandSchema.safeParse({ ...hand, heroNetCents: -1001 });
+    expect(result.success).toBe(false);
+    expect(result.error?.issues[0]?.path).toEqual(['heroNetCents']);
+  });
+
+  it('rejects a stack that is not positive', () => {
+    expect(HandSchema.safeParse({ ...hand, heroStackCents: 0 }).success).toBe(false);
   });
 });

@@ -68,12 +68,30 @@ it('returns the stored hand with its actions in order', async () => {
   expect(await findHand(hand.handId)).toEqual({
     ...hand,
     heroCards: ['As', 'Kd'],
+    heroStackCents: 1000,
+    heroNetCents: -25,
     actions: [
       { street: 'preflop', position: 'cutoff', type: 'raise', amountCents: 25, isAllIn: false },
       { street: 'preflop', position: 'button', type: 'call', amountCents: 25, isAllIn: false },
       { street: 'flop', position: 'cutoff', type: 'check' },
     ],
   });
+});
+
+it('rejects a net loss bigger than the stack with 400', async () => {
+  const res = await postHand({
+    ...hand,
+    handId: 'lost-too-much',
+    heroNetCents: -(hand.heroStackCents + 1),
+  });
+  expect(res.status).toBe(400);
+  expect(await findHand('lost-too-much')).toBeUndefined();
+});
+
+it('rejects a hand without the hero stack and net with 400', async () => {
+  const { heroStackCents, heroNetCents, ...withoutResult } = hand;
+  const res = await postHand({ ...withoutResult, handId: 'no-result' });
+  expect(res.status).toBe(400);
 });
 
 it('does not store the actions twice for a duplicate hand', async () => {
