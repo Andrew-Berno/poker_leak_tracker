@@ -14,12 +14,14 @@ bun install
 bunx drizzle-kit push
 bun run dev
 curl -X POST localhost:3000/imports -H "Content-Type: text/plain" --data-binary @fixtures/ignition/session-2026-11-15.txt
-```
+# {"jobId":"51093940-..."}
 
-Output:
+curl localhost:3000/imports/<jobId>
+# {"status":"done","total":62,"imported":62,"duplicates":0,"failures":[],...}
 
-```
-{"total":62,"imported":62,"duplicates":0,"failed":[]}
+# in a second terminal:
+curl localhost:3000/stats
+# {"overall":{"hands":62,"vpip":37.1,"pfr":27.4,"bbPer100":-18.87},"byPosition":[...]}
 ```
 
 ## Design Decisions
