@@ -31,7 +31,7 @@ export const parseMoney = (text: string): number => {
 // Parse hand
 
 const HAND_ID = /^Ignition Hand #(\d+) /;
-const SEAT = /^Seat \d+: (.+?)( \[ME\])? \(\$[\d.]+ in chips\)$/;
+const SEAT = /^Seat \d+: (.+?)( \[ME\])? \((\$[\d.]+) in chips\)$/;
 const PLAYER_LINE = /^(.+?)(?: \[ME\])? : (.+)$/;
 const BIG_BLIND = /^.+ : Big blind (\$\S+)$/m;
 const HERO_CARDS = /^.+ \[ME\] : Card dealt to a spot \[(\S+) (\S+)\]$/m;
@@ -55,8 +55,6 @@ const IGNORED_PLAYER_EVENTS: readonly RegExp[] = [
   /^Does not show \[/,
   /^Showdown \[/,
   /^Mucks \[/,
-  /^Hand result \$/,
-  /^Return uncalled portion of bet \$/,
   /^Table deposit \$/,
   /^Table leave user$/,
   /^Seat (?:sit out|re-join|stand)$/,
@@ -81,7 +79,10 @@ type Move =
   | { kind: 'raise'; addedCents: number; toCents: number; isAllIn: boolean }
   // "All-in $x" can be a bet, a call or a raise: that depends on the bets
   // already in, so the main loop decides.
-  | { kind: 'allIn'; addedCents: number };
+  | { kind: 'allIn'; addedCents: number }
+  // Chips coming back: a pot won, or the part of a bet nobody called.
+  | { kind: 'won'; cents: number }
+  | { kind: 'returned'; cents: number };
 
 // Blinds and posted chips before the cards are dealt. They count toward what
 // each player has in for preflop, so an all-in can be compared with the bet.
@@ -118,6 +119,19 @@ const parseMove = (text: string): Move | undefined => {
   if (allIn) {
     const [, amount = ''] = allIn;
     return { kind: 'allIn', addedCents: parseMoney(amount) };
+  }
+
+  // One line per pot won, so a player can have several with side pots.
+  const won = /^Hand result(?:-Side pot)? (\$\S+)$/.exec(text);
+  if (won) {
+    const [, amount = ''] = won;
+    return { kind: 'won', cents: parseMoney(amount) };
+  }
+
+  const returned = /^Return uncalled portion of bet (\$\S+)$/.exec(text);
+  if (returned) {
+    const [, amount = ''] = returned;
+    return { kind: 'returned', cents: parseMoney(amount) };
   }
 
   return undefined;
@@ -173,7 +187,13 @@ export const parseHand = (block: string): Hand => {
   const seats = lines.flatMap((line) => {
     const match = SEAT.exec(line);
     return match
-      ? [{ label: match[1] ?? '', isHero: match[2] !== undefined }]
+      ? [
+          {
+            label: match[1] ?? '',
+            isHero: match[2] !== undefined,
+            stack: match[3] ?? '',
+          },
+        ]
       : [];
   });
   const labels = seats.map((seat) => seat.label);
@@ -214,10 +234,23 @@ export const parseHand = (block: string): Hand => {
     const post = POST.exec(player?.[2] ?? '');
     if (player && post) {
       const label = player[1] ?? '';
-      committed.set(label, (committed.get(label) ?? 0) + parseMoney(post[1] ?? ''));
+      committed.set(
+        label,
+        (committed.get(label) ?? 0) + parseMoney(post[1] ?? ''),
+      );
     }
   }
   let currentBet = Math.max(0, ...committed.values());
+
+  // The hero's money for the net result. Each street's chips are added when
+  // the street ends, because a raise replaces (not adds to) what was in.
+  let heroInvested = 0;
+  let heroCollected = 0;
+  const endStreet = () => {
+    heroInvested += committed.get(hero.label) ?? 0;
+    committed.clear();
+    currentBet = 0;
+  };
 
   const actions: Action[] = [];
   let street: Street = 'preflop';
@@ -228,8 +261,7 @@ export const parseHand = (block: string): Hand => {
     const marker = STREET_MARKERS.find(([prefix]) => line.startsWith(prefix));
     if (marker) {
       street = marker[1];
-      committed.clear();
-      currentBet = 0;
+      endStreet();
       continue;
     }
 
@@ -244,6 +276,15 @@ export const parseHand = (block: string): Hand => {
 
     const label = player[1] ?? '';
     const position = positionOf(label);
+
+    // Only the hero's money is tracked; other players' results are skipped.
+    if (move.kind === 'won' || move.kind === 'returned') {
+      if (label === hero.label) {
+        if (move.kind === 'won') heroCollected += move.cents;
+        else heroInvested -= move.cents;
+      }
+      continue;
+    }
 
     if (move.kind === 'fold' || move.kind === 'check') {
       actions.push({ street, position, type: move.kind });
@@ -315,6 +356,7 @@ export const parseHand = (block: string): Hand => {
     committed.set(label, total);
     currentBet = Math.max(currentBet, total);
   }
+  endStreet();
 
   return HandSchema.parse({
     handId,
@@ -322,6 +364,8 @@ export const parseHand = (block: string): Hand => {
     heroPosition: positionOf(hero.label),
     heroCards: [heroCards[1], heroCards[2]],
     board,
+    heroStackCents: parseMoney(hero.stack),
+    heroNetCents: heroCollected - heroInvested,
     actions,
   });
 };

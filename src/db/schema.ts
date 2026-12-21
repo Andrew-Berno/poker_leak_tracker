@@ -30,6 +30,8 @@ export const hands = pgTable('hands', {
   heroPosition: positionEnum('hero_position').notNull(),
   heroCards: text('hero_cards').array().notNull(),
   board: text('board').array().notNull().default([]),
+  heroStackCents: integer('hero_stack_cents').notNull(),
+  heroNetCents: integer('hero_net_cents').notNull(),
   createdAt: timestamp('created_at').defaultNow().notNull(),
 });
 

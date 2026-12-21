@@ -20,6 +20,8 @@ export const addHand = async (hand: Hand): Promise<AddHandResult> => {
         heroPosition: hand.heroPosition,
         heroCards: hand.heroCards,
         board: hand.board,
+        heroStackCents: hand.heroStackCents,
+        heroNetCents: hand.heroNetCents,
       })
       .onConflictDoNothing()
       .returning({ handId: hands.handId });
@@ -81,6 +83,8 @@ export const listHands = async (): Promise<Hand[]> => {
       heroPosition: row.heroPosition,
       heroCards: row.heroCards,
       board: row.board,
+      heroStackCents: row.heroStackCents,
+      heroNetCents: row.heroNetCents,
       actions: actionsByHand.get(row.handId) ?? [],
     }),
   );

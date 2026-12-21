@@ -4,6 +4,8 @@
   "heroPosition": "button",
   "heroCards": ["As", "Kd"],
   "board": ["Qh", "Jc", "2s"],
+  "heroStackCents": 1000,
+  "heroNetCents": -25,
   "actions": [
     {
       "street": "preflop",

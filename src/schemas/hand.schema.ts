@@ -47,18 +47,26 @@ export type Action = z.infer<typeof ActionSchema>;
 
 export const CardSchema = z.string().regex(/^[AKQJT2-9][shdc]$/);
 
-export const HandSchema = z.object({
-  handId: z.string().min(1),
-  bigBlindCents: z.number().int().positive(),
-  heroPosition: PositionSchema,
-  heroCards: z.tuple([CardSchema, CardSchema]),
-  board: z
-    .array(CardSchema)
-    .refine(
-      (cards) => [0, 3, 4, 5].includes(cards.length),
-      'Board must have 0, 3, 4, or 5 cards',
-    ),
-  actions: z.array(ActionSchema),
-});
+export const HandSchema = z
+  .object({
+    handId: z.string().min(1),
+    bigBlindCents: z.number().int().positive(),
+    heroPosition: PositionSchema,
+    heroCards: z.tuple([CardSchema, CardSchema]),
+    board: z
+      .array(CardSchema)
+      .refine(
+        (cards) => [0, 3, 4, 5].includes(cards.length),
+        'Board must have 0, 3, 4, or 5 cards',
+      ),
+    actions: z.array(ActionSchema),
+    // The hero's chips when the hand starts, and what they won (+) or lost (-).
+    heroStackCents: z.number().int().positive(),
+    heroNetCents: z.number().int(),
+  })
+  .refine((hand) => hand.heroNetCents >= -hand.heroStackCents, {
+    message: 'heroNetCents cannot be a bigger loss than heroStackCents',
+    path: ['heroNetCents'],
+  });
 
 export type Hand = z.infer<typeof HandSchema>;
